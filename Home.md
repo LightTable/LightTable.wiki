@@ -2,4 +2,8 @@
 
 Current build release: **0.2.0**
 
-[Using the Light-Table-Playground](#)
+***
+
+### Wiki-Articles:
+
+[Using the Command Bar](https://github.com/Kodowa/Light-Table-Playground/wiki/The-Command-Bar)
