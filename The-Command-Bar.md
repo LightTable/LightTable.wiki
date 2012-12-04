@@ -11,16 +11,22 @@
 
 ***
 
-**Usage**:
+**Example Usage**:
 
 `new /path/to/file/file-name`
 
-`set [...]`*
+`set font-size 12`
 
-`find [...]`*
+`set line-numbers true|false`
+
+`set theme solarizeddark`*
+
+`find [...]`
 
 `open /path/to/file/file-name`
 
 `instarepl`
 
 `connect path/to/project-directory`
+
+*More themes can be found [here](http://codemirror.net/demo/theme.html).
