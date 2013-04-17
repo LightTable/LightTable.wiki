@@ -1,0 +1,38 @@
+* How to get started with Light Table
+
+I guess everyone is busy adding new features, so I want to write a start page
+for this potentially great tool. Bare in mind I am new to clojure and Light
+Table myself. This is only to get you started.
+
+** Install it from lighttable.com
+** Open a new file by pressing Ctrl-N
+   type (+ 1 2) Ctrl-Enter or (Cmd-Return on Mac)
+
+   This will tell LT to install dependencies. Then eval that expression.
+** Start a instarepl
+   Press Ctrl-Space to show the command bar, then
+   type "repl" in the command search box, select one item to run it:
+
+   - Open a clojure instarepl
+   - Make current editor an instarepl
+
+   instarepl currently only works for clojure files (.clj).
+** What next
+   You may want to
+   - Check the shortcuts. Type Ctrl-Space shortcut Enter
+
+     The basic shortcuts
+
+     #+BEGIN_SRC text
+         Ctrl-W       close tab
+         Ctrl-O       open file
+         Ctrl-N       new file
+         Ctrl-F       find
+         Ctrl-Space   show command bar
+         Ctrl-digit   switch to the Nth tab
+     #+END_SRC
+
+   - Change theme. Type Ctrl-Space theme Enter
+   - Try vim mode. Type Ctrl-Space vim mode Enter
+   - See changelog. Type Ctrl-Space version Enter
+   - Contribute to this wiki page. Questions and updates welcome.
