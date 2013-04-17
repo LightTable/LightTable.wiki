@@ -5,6 +5,7 @@ for this potentially great tool. Bare in mind I am new to clojure and Light
 Table myself. This is only to get you started.
 
 ** Install it from lighttable.com
+   [[http://www.lighttable.com/]]
 ** Install dependencies
    Start LT. Open a new file by pressing Ctrl-N
 
