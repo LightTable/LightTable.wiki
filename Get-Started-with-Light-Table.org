@@ -5,8 +5,10 @@ for this potentially great tool. Bare in mind I am new to clojure and Light
 Table myself. This is only to get you started.
 
 ** Install it from lighttable.com
-** Open a new file by pressing Ctrl-N
-   type (+ 1 2) Ctrl-Enter or (Cmd-Return on Mac)
+** Install dependencies
+   Start LT. Open a new file by pressing Ctrl-N
+
+   type (+ 1 2) Ctrl-Enter (Cmd-Return on Mac)
 
    This will tell LT to install dependencies. Then eval that expression.
 ** Start a instarepl
