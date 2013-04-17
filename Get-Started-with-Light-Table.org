@@ -38,4 +38,5 @@ Table myself. This is only to get you started.
    - Change theme. Type Ctrl-Space theme Enter
    - Try vim mode. Type Ctrl-Space vim mode Enter
    - See changelog. Type Ctrl-Space version Enter
+   - Check the few buttons on the left side.
    - Contribute to this wiki page. Questions and updates welcome.
