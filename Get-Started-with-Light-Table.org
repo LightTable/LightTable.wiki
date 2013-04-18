@@ -1,7 +1,7 @@
 * How to get started with Light Table
 
 I guess everyone is busy adding new features, so I want to write a start page
-for this potentially great tool. Bare in mind I am new to clojure and Light
+for this potentially great tool. Bear in mind I am new to clojure and Light
 Table myself. This is only to get you started.
 
 ** Install it from lighttable.com
