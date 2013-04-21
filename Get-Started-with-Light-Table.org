@@ -9,6 +9,8 @@ Table myself. This is only to get you started.
 ** Install dependencies
    Start LT. Open a new file by pressing Ctrl-N
 
+   Set syntax to Clojure (Ctrl-Space to open the command bar, then type/select 'Set editor syntax', type/select Clojure)
+
    type (+ 1 2) Ctrl-Enter (Cmd-Return on Mac)
 
    This will tell LT to install dependencies. Then eval that expression.
