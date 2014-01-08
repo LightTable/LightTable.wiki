@@ -34,7 +34,7 @@ Table myself. This is only to get you started.
          Ctrl-N       new file
          Ctrl-F       find
          Ctrl-Space   show command bar
-         Ctrl-digit   switch to the Nth tab
+         Cmd-digit   switch to the Nth tab (Alt-digit on Linux)
      #+END_SRC
 
 
