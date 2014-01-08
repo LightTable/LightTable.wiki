@@ -37,8 +37,10 @@ Table myself. This is only to get you started.
          Ctrl-digit   switch to the Nth tab
      #+END_SRC
 
-   - Change theme. Type Ctrl-Space theme Enter
-   - Try vim mode. Type Ctrl-Space vim mode Enter
-   - See changelog. Type Ctrl-Space version Enter
-   - Check the few buttons on the left side.
-   - Contribute to this wiki page. Questions and updates welcome.
+
+To change various settings type Ctrl-Space Settings: User behaviors
+
+- Change a theme by editing the string theme name in (:lt.objs.style/set-theme "default") for example (:lt.objs.style/set-theme "ibdknox")
+- Try vim mode by adding (:lt.plugins.vim/activate-vim)
+- Try emacs mode by adding (:lt.plugins.emacs/activate-emacs)
+- Contribute to this wiki page. Questions and updates welcome.
