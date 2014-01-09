@@ -22,6 +22,13 @@ Table myself. This is only to get you started.
    - Make current editor an instarepl
 
    instarepl currently only works for clojure files (.clj).
+
+** User settings
+
+- Mac: ~/Library/Application Support/LightTable/settings/
+- Linux: ~/.config/LightTable/settings/
+- Windows: %APPDATALOCAL%/LightTable/settings/
+
 ** What next
    You may want to
    - Check the shortcuts. Type Ctrl-Space shortcut Enter
