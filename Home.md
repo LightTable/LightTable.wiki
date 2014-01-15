@@ -11,7 +11,7 @@
 ## Plugins
 
 ### Language Plugins
-- Ruby: https://github.com/existentialmutt/lt-ruby (also [this one](https://github.com/darthdeus/LightTable-Ruby), see [discussion](https://groups.google.com/forum/#!searchin/light-table-discussion/ruby/light-table-discussion/e2mo0pfY4v4/OkCUJCcjyMsJ))
+- Ruby: https://github.com/existentialmutt/lt-ruby <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/WcyCzOWdtjo)> ([another one plugin](https://github.com/darthdeus/LightTable-Ruby), see [discussion](https://groups.google.com/forum/#!searchin/light-table-discussion/ruby/light-table-discussion/e2mo0pfY4v4/OkCUJCcjyMsJ))
 
 For *not yet implemented* plugins see 
 [wishlist](https://github.com/LightTable/LightTable/wiki/Feature-wishlist)
