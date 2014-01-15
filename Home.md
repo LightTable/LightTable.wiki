@@ -12,3 +12,6 @@
 - Ruby: https://github.com/existentialmutt/lt-ruby
 - R: someone interested in this?
 - Lua: same as above?
+
+## OS Distributions Package
+- Arch Linux AUR: https://aur.archlinux.org/packages/lighttable/
