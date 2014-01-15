@@ -30,6 +30,7 @@ All we came to Lighttable form some other enviroment. Let's describe its killer 
 
 ### Vim
 ### SublimeText
+  * multiple cursors / column / ctrl-d to select 
 ### Jetbrains/Eclipse/Netbeans, etc
 
 ## Language plugins
