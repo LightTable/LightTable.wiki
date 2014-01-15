@@ -5,3 +5,10 @@
 ***
 
 ### This wiki includes information for build release: **0.6.0**
+
+## Plugins
+
+### Language Plugins
+- Ruby: https://github.com/existentialmutt/lt-ruby
+- R: someone interested in this?
+- Lua: same as above?
