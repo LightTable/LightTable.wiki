@@ -32,6 +32,7 @@ All we came to Lighttable form some other enviroment. Let's describe its killer 
 ### SublimeText
   * multiple cursors / column edit / ctrl-d to select text matching selection, etc
   * Go to definition anywhere in project with fuzzy complete
+
 ### Jetbrains/Eclipse/Netbeans, etc
 
 ## Language plugins
