@@ -1,12 +1,12 @@
+Originally compiled from [this discussion](https://groups.google.com/forum/#!msg/light-table-discussion/ua7quu0v2s4/wqXd5KuVVsAJ).
 
-See: https://groups.google.com/forum/#!msg/light-table-discussion/ua7quu0v2s4/wqXd5KuVVsAJ
+Most desired features may be implemented as [Lighttable plugins](https://github.com/LightTable/LightTable#plugins). Althought some facilities require LT's core modification or adding hook into LT's core.
 
 ## General
 
   * Console plugin
-  * Git plugin (like [magit](https://github.com/magit/magit)?). [info](https://groups.google.com/d/msg/light-table-discussion/ua7quu0v2s4/Qt_6ceHi5nYJ)
-  * A kill ring (*Emacs*)
-  * A mark ring (*Emacs*)
+  * Git plugin (like [magit](https://github.com/magit/magit)?). [discussion](https://groups.google.com/d/msg/light-table-discussion/ua7quu0v2s4/Qt_6ceHi5nYJ)
+      * Reuse some code from [ungit project](https://github.com/FredrikNoren/ungit)?
   * Keyboard based directory browser (like dired in *Emacs*)
   * Remote browsing/editing over SSH (like *Emacs* tramp)
   * A SQL plugin for interacting with databases
@@ -19,10 +19,22 @@ See: https://groups.google.com/forum/#!msg/light-table-discussion/ua7quu0v2s4/wq
   * Bookmark facility (the ability to bookmark a line in a file and save it in a workspace)
   * Merge mode (merging/diffing files inside LT)
   * [Editorconfig](http://editorconfig.org/) plugin
+
+## Inspirated by
+
+All we came to Lighttable form some other enviroment. Let's describe its killer features you can't live without so someone consider porting it to LT.
+
+### Emacs
+  * A [kill ring](http://www.gnu.org/software/emacs/manual/html_node/emacs/Kill-Ring.html)/[mark ring](http://www.gnu.org/software/emacs/manual/html_node/emacs/Mark-Ring.html).
   * [Orgmode](http://orgmode.org/)
+
+### Vim
+### SublimeText
+### Jetbrains/Eclipse/Netbeans, etc
 
 ## Language plugins
 
+  * <del>Ruby</del> <ins>[implemented](https://github.com/LightTable/LightTable/wiki#plugins)</ins>
   * F#
   * R: someone interested in this?
   * Lua: same as above?
