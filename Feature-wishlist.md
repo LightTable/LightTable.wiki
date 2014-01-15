@@ -5,12 +5,12 @@ Most desired features may be implemented as [Lighttable plugins](https://github.
 ## General
 
   * Console plugin
-  * Git plugin (like [magit](https://github.com/magit/magit)?). [discussion](https://groups.google.com/d/msg/light-table-discussion/ua7quu0v2s4/Qt_6ceHi5nYJ)
+  * Git plugin (like [magit](https://github.com/magit/magit)?). <[discussion](https://groups.google.com/d/msg/light-table-discussion/ua7quu0v2s4/Qt_6ceHi5nYJ)>
       * Reuse some code from [ungit project](https://github.com/FredrikNoren/ungit)?
   * Keyboard based directory browser (like dired in *Emacs*)
   * Remote browsing/editing over SSH (like *Emacs* tramp)
   * A SQL plugin for interacting with databases
-  * JsLint and JsMin (why not [JSHint](https://github.com/LightTable/JSHint)?)
+  * JsLint and JsMin <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/oUiGIRobjLI)> (why not [JSHint](https://github.com/LightTable/JSHint)?)
   * MDN deffiniton lookup (general documentation lookup plugin?)
   * Theme editor
   * Checkers/hinters for supported languages. Something like [flycheck](https://github.com/flycheck/flycheck)? General linting plugin with hooks in language modes?
@@ -39,4 +39,4 @@ All we came to Lighttable form some other enviroment. Let's describe its killer 
   * R: someone interested in this?
   * Lua: same as above?
   * CoffeeScript
-  * C/C++ (see [thread](https://groups.google.com/forum/#!msg/light-table-discussion/IZWv-84NU6g/tWyQtCRVAMkJ))
+  * C/C++ <[discussion](https://groups.google.com/forum/#!msg/light-table-discussion/IZWv-84NU6g/tWyQtCRVAMkJ)>
