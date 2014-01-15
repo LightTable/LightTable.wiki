@@ -1,8 +1,8 @@
 ## Overview
 
-* [Get Started with Light Table](https://github.com/Kodowa/Light-Table-Playground/wiki/Get-Started-with-Light-Table)
-* [Internals](https://github.com/LightTable/LightTable/wiki/Internals)
-* [Feature Withlist](https://github.com/LightTable/LightTable/wiki/Feature-wishlist)
+  * [Get Started with Light Table](https://github.com/Kodowa/Light-Table-Playground/wiki/Get-Started-with-Light-Table)
+  * [Internals](https://github.com/LightTable/LightTable/wiki/Internals)
+  * [Feature Withlist](https://github.com/LightTable/LightTable/wiki/Feature-wishlist)
 
 ***
 
@@ -11,7 +11,8 @@
 ## Plugins
 
 ### Language Plugins
-- Ruby: https://github.com/existentialmutt/lt-ruby <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/WcyCzOWdtjo)> ([another one plugin](https://github.com/darthdeus/LightTable-Ruby), see [discussion](https://groups.google.com/forum/#!searchin/light-table-discussion/ruby/light-table-discussion/e2mo0pfY4v4/OkCUJCcjyMsJ))
+  * [Ruby](https://github.com/existentialmutt/lt-ruby) <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/WcyCzOWdtjo)> ([another one plugin](https://github.com/darthdeus/LightTable-Ruby), see [discussion](https://groups.google.com/forum/#!searchin/light-table-discussion/ruby/light-table-discussion/e2mo0pfY4v4/OkCUJCcjyMsJ))
+  * [Haskell](https://github.com/jetaggart/light-haskell) <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/ZxPJjITumJk)>
 
 For *not yet implemented* plugins see 
 [wishlist](https://github.com/LightTable/LightTable/wiki/Feature-wishlist)
