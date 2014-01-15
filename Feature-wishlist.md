@@ -20,7 +20,7 @@ Most desired features may be implemented as [Lighttable plugins](https://github.
   * Merge mode (merging/diffing files inside LT)
   * [Editorconfig](http://editorconfig.org/) plugin
 
-## Inspirated by
+## Inspired by
 
 All we came to Lighttable form some other enviroment. Let's describe its killer features you can't live without so someone consider porting it to LT.
 
