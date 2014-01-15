@@ -37,7 +37,8 @@ All we came to Lighttable form some other enviroment. Let's describe its killer 
 
 ## Language plugins
 
-  * <del>Ruby</del> <ins>[implemented](https://github.com/LightTable/LightTable/wiki#plugins)</ins>
+  * <del>Ruby</del> <ins>[work in progress](https://github.com/LightTable/LightTable/wiki#plugins)</ins>
+  * <del>Haskell</del> <ins>[work in progress](https://github.com/LightTable/LightTable/wiki#plugins)</ins>
   * F#
   * R: someone interested in this?
   * Lua: same as above?
