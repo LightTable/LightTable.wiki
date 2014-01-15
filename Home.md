@@ -2,6 +2,7 @@
 
 * [Get Started with Light Table](https://github.com/Kodowa/Light-Table-Playground/wiki/Get-Started-with-Light-Table)
 * [Internals](https://github.com/LightTable/LightTable/wiki/Internals)
+* [Feature Withlist](https://github.com/LightTable/LightTable/wiki/Feature-wishlist)
 
 ***
 
@@ -10,9 +11,10 @@
 ## Plugins
 
 ### Language Plugins
-- Ruby: https://github.com/existentialmutt/lt-ruby
-- R: someone interested in this?
-- Lua: same as above?
+- Ruby: https://github.com/existentialmutt/lt-ruby (also [this one](https://github.com/darthdeus/LightTable-Ruby), see [discussion](https://groups.google.com/forum/#!searchin/light-table-discussion/ruby/light-table-discussion/e2mo0pfY4v4/OkCUJCcjyMsJ))
+
+For *not yet implemented* plugins see 
+[wishlist](https://github.com/LightTable/LightTable/wiki/Feature-wishlist)
 
 ## OS Distributions Package
 - Arch Linux AUR: https://aur.archlinux.org/packages/lighttable/
