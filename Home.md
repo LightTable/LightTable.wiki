@@ -4,6 +4,10 @@
   * [For Developers](https://github.com/LightTable/LightTable/wiki/For-Developers)
   * [Feature Wishlist](https://github.com/LightTable/LightTable/wiki/Feature-wishlist)
 
+## How Tos
+
+  * [How To: Show inline docs for an element](https://github.com/LightTable/LightTable/wiki/How-To:-Show-inline-docs-for-an-element)
+
 ***
 
 ### This wiki includes information for build release: **0.6.0**
