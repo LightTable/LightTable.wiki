@@ -44,3 +44,4 @@ All we came to Lighttable form some other enviroment. Let's describe its killer 
   * Lua: same as above?
   * CoffeeScript
   * C/C++ <[discussion](https://groups.google.com/forum/#!msg/light-table-discussion/IZWv-84NU6g/tWyQtCRVAMkJ)>
+  * Java
