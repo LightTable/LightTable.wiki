@@ -1,7 +1,7 @@
 ## Overview
 
   * [Get Started with Light Table](https://github.com/Kodowa/Light-Table-Playground/wiki/Get-Started-with-Light-Table)
-  * [Internals](https://github.com/LightTable/LightTable/wiki/Internals)
+  * [For Developers](https://github.com/LightTable/LightTable/wiki/For-Developers)
   * [Feature Withlist](https://github.com/LightTable/LightTable/wiki/Feature-wishlist)
 
 ***
