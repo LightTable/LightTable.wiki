@@ -7,6 +7,7 @@
 ## How Tos
 
   * [How To: Show inline docs for an element](https://github.com/LightTable/LightTable/wiki/How-To:-Show-inline-docs-for-an-element)
+  * [How To: Configure Paredit with Vim mode](https://github.com/LightTable/LightTable/wiki/How-To:-Configure-Paredit-with-Vim-mode)
 
 ***
 
