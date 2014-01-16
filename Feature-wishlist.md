@@ -5,7 +5,7 @@ Most desired features may be implemented as [Lighttable plugins](https://github.
 ## General
 
   * Console plugin
-  * Git plugin (like [magit](https://github.com/magit/magit)?). <[discussion](https://groups.google.com/d/msg/light-table-discussion/ua7quu0v2s4/Qt_6ceHi5nYJ)>
+  * [Git plugin](https://github.com/LightTable/LightTable/wiki/Git-Plugin-design) (like [magit](https://github.com/magit/magit)?). <[discussion](https://groups.google.com/d/msg/light-table-discussion/ua7quu0v2s4/Qt_6ceHi5nYJ)>
       * Reuse some code from [ungit project](https://github.com/FredrikNoren/ungit)?
   * Keyboard based directory browser (like dired in *Emacs*)
   * Remote browsing/editing over SSH (like *Emacs* tramp)
