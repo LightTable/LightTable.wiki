@@ -1,12 +1,18 @@
+## Essential ClojureScript
+
 LightTable is writen in [ClojureScript](http://clojure.org/clojurescript). 
 
-Consider to check out [the David Nolen's tutorial](http://swannodette.github.io/2014/01/15/clojurescript-for-light-table-users/).
+Consider to check out [the David Nolen's tutorial](http://swannodette.github.io/2014/01/15/clojurescript-for-light-table-users/) before digging into LT's core.
 
 *More ClojureScript tutorials here?*
 
-## Links
+## Internals
 
 * Introduction to BOT: [The IDE as a value](http://www.chris-granger.com/2013/01/24/the-ide-as-data/)
 * Official [README](https://github.com/LightTable/LightTable/blob/master/README.md)
-* Helpful LT [discussion thread](https://groups.google.com/forum/#!topic/light-table-discussion/T3DhzWhabok).
+* Helpful LT [discussion topik](https://groups.google.com/forum/#!topic/light-table-discussion/T3DhzWhabok).
+
+## Plugin creating
+
+* Lein template: https://github.com/mdhaney/lt-plugin-template
 * Jakub Arnold [plugin creating tutorial](http://blog.jakubarnold.cz/light-table-plugin-tutorial).
