@@ -17,3 +17,4 @@ Consider to check out [the David Nolen's tutorial](http://swannodette.github.io/
 * Lein template: https://github.com/mdhaney/lt-plugin-template
 * Quick Start: http://youtu.be/j91Li9kL0t8
 * Jakub Arnold [plugin creating tutorial](http://blog.jakubarnold.cz/light-table-plugin-tutorial).
+* [Guidelines for building eval for a language](https://groups.google.com/d/msg/light-table-discussion/Dg0ldzLx4F4/AYNiYCLwhlwJ)
