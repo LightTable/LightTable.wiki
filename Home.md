@@ -14,6 +14,7 @@ For *not yet implemented* plugins see [wishlist](https://github.com/LightTable/L
   * [Claire](https://github.com/joshuafcole/claire) Fuzzy File Finder <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/fP2snRIbT28)> *has JS guts*
   * [Recall](https://github.com/joshuafcole/recall) Workspace persistance *JS guts too*
   * [AltTab](https://github.com/eldargab/LT-AltTab)-like navigation between tabs <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/Vqflv62bwVc)>
+  * [lt-tmux](https://github.com/MarcoPolo/lt-tmux) a plugin for sending text to a tmux session <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/HWYf0rXdulE)>
 
 ### Language Plugins
 
