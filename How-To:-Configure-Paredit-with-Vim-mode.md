@@ -1,4 +1,4 @@
-Add the following snippet to `Settings: User behaviors`.
+Add the following snippet to `Settings: User keymap`.
 
 ```clojure
 {:+ {
