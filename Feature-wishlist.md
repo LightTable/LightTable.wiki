@@ -45,3 +45,4 @@ All we came to Lighttable form some other enviroment. Let's describe its killer 
   * CoffeeScript
   * C/C++ <[discussion](https://groups.google.com/forum/#!msg/light-table-discussion/IZWv-84NU6g/tWyQtCRVAMkJ)>
   * Java
+  * PHP <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/Vqflv62bwVc)>
