@@ -1,4 +1,4 @@
-  * [[Get Started with Light Table]]
+  * [[For Users]]
   * [[For Developers]]
   * [[Feature Wishlist]]
 
