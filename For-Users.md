@@ -2,7 +2,7 @@
 
 ### Install it from lighttable.com
 
-   http://www.lighttable.com/
+http://www.lighttable.com/
 
 ### Install dependencies
 
@@ -52,3 +52,11 @@ You may want to
     * Try vim mode by adding (:lt.plugins.vim/activate-vim)
     * Try emacs mode by adding (:lt.plugins.emacs/activate-emacs)
     * Contribute to this wiki page. Questions and updates welcome.
+
+## Tutorials & Screencasts
+
+  * [Getting the feel for the Light Table's instarepl](http://blog.maio.cz/2013/08/getting-feel-for-light-tables-instarepl.html) by Marian Schubert
+  * [Set of screencasts](http://www.youtube.com/user/Misophistful/videos) on Clojure programming in LightTable by James Trunk
+  * [Set of screencasts](http://www.youtube.com/user/zubairq/videos) on ClojureScript programmin in LightTable by Zubair Quraishi
+  * [ClojureScript Analysis & Compilation](http://swannodette.github.io/2014/01/14/clojurescript-analysis--compilation/) in LightTable by David Nolen
+  
