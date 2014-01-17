@@ -1,11 +1,12 @@
-  * [Get Started with Light Table](https://github.com/Kodowa/Light-Table-Playground/wiki/Get-Started-with-Light-Table)
-  * [For Developers](https://github.com/LightTable/LightTable/wiki/For-Developers)
-  * [Feature Wishlist](https://github.com/LightTable/LightTable/wiki/Feature-wishlist)
+  * [[Get Started with Light Table]]
+  * [[For Developers]]
+  * [[Feature Wishlist]]
 
 ## How Tos
   * [General FAQ](https://github.com/LightTable/LightTable/wiki/FAQ)
-  * [How To: Show inline docs for an element](https://github.com/LightTable/LightTable/wiki/How-To:-Show-inline-docs-for-an-element)
-  * [How To: Configure Paredit with Vim mode](https://github.com/LightTable/LightTable/wiki/How-To:-Configure-Paredit-with-Vim-mode)
+  * [[How To: Show inline docs for an element]]
+  * [[How To: Configure Paredit with Vim mode]]
+  * [[How To: Hide intro page]]
 
 ## Plugins
 
