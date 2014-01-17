@@ -1,12 +1,8 @@
-* How to get started with Light Table
+## How to get started with Light Table
 
-I guess everyone is busy adding new features, so I want to write a start page
-for this potentially great tool. Bear in mind I am new to clojure and Light
-Table myself. This is only to get you started.
-
-** Install it from lighttable.com
+### Install it from lighttable.com
    [[http://www.lighttable.com/]]
-** Install dependencies
+### Install dependencies
    Start LT. Open a new file by pressing Ctrl-N
 
    Set syntax to Clojure (Ctrl-Space to open the command bar, then type/select 'Set editor syntax', type/select Clojure)
@@ -14,7 +10,7 @@ Table myself. This is only to get you started.
    type (+ 1 2) Ctrl-Enter (Cmd-Return on Mac)
 
    This will tell LT to install dependencies. Then eval that expression.
-** Start a instarepl
+### Start a instarepl
    Press Ctrl-Space to show the command bar, then
    type "repl" in the command search box, select one item to run it:
 
@@ -23,13 +19,13 @@ Table myself. This is only to get you started.
 
    instarepl currently only works for clojure files (.clj).
 
-** User settings
+### User settings
 
 - Mac: ~/Library/Application Support/LightTable/settings/
 - Linux: ~/.config/LightTable/settings/
 - Windows: %APPDATALOCAL%/LightTable/settings/
 
-** What next
+### What next
    You may want to
    - Check the shortcuts. Type Ctrl-Space shortcut Enter
 
@@ -51,3 +47,6 @@ To change various settings type Ctrl-Space Settings: User behaviors
 - Try vim mode by adding (:lt.plugins.vim/activate-vim)
 - Try emacs mode by adding (:lt.plugins.emacs/activate-emacs)
 - Contribute to this wiki page. Questions and updates welcome.
+
+## In Use
+  * [Set of 
