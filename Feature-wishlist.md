@@ -1,6 +1,6 @@
 Originally compiled from [this discussion](https://groups.google.com/forum/#!msg/light-table-discussion/ua7quu0v2s4/wqXd5KuVVsAJ).
 
-Most desired features may be implemented as [Lighttable plugins](https://github.com/LightTable/LightTable#plugins). Althought some facilities require LT's core modification or adding hook into LT's core.
+Most desired features may be implemented as [LightTable plugins](https://github.com/LightTable/LightTable#plugins). Although some facilities require LT's core modification or adding hook into LT's core.
 
 ## General
 
@@ -11,18 +11,18 @@ Most desired features may be implemented as [Lighttable plugins](https://github.
   * Remote browsing/editing over SSH (like *Emacs* tramp)
   * A SQL plugin for interacting with databases
   * JsLint and JsMin <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/oUiGIRobjLI)> (why not [JSHint](https://github.com/LightTable/JSHint)?)
-  * MDN deffiniton lookup (general documentation lookup plugin?)
+  * MDN definition lookup (general documentation lookup plugin?)
   * Theme editor
   * Checkers/hinters for supported languages. Something like [flycheck](https://github.com/flycheck/flycheck)? General linting plugin with hooks in language modes?
   * Paredit-like functionality for supported languages (select syntax form, expand selecton)
-  * Macroses (the ability to store the sequence of keystokes, replay it and, may be, save it as ClojureScript code)
+  * Macros (the ability to store the sequence of keystrokes, replay it and, may be, save it as ClojureScript code)
   * Bookmark facility (the ability to bookmark a line in a file and save it in a workspace)
   * Merge mode (merging/diffing files inside LT)
   * [Editorconfig](http://editorconfig.org/) plugin
 
 ## Inspired by
 
-All we came to Lighttable form some other enviroment. Let's describe its killer features you can't live without so someone consider porting it to LT.
+All of us came to LightTable from some other environment. Let's describe its killer features you can't live without so someone consider porting it to LT.
 
 ### Emacs
   * A [kill ring](http://www.gnu.org/software/emacs/manual/html_node/emacs/Kill-Ring.html)/[mark ring](http://www.gnu.org/software/emacs/manual/html_node/emacs/Mark-Ring.html).
