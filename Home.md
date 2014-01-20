@@ -7,6 +7,7 @@
   * [[How To: Show inline docs for an element]]
   * [[How To: Configure Paredit with Vim mode]]
   * [[How To: Hide intro page]]
+  * [[How To: Get rid of the menubar at the top]]
 
 ## Plugins
 
