@@ -21,7 +21,12 @@ For *not yet implemented* plugins see [wishlist](https://github.com/LightTable/L
   * [Vim-Focus](https://github.com/mmower/vim-focus) automatically switch to Vim's normal-mode on focus loosing <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/p_D9_g70L6Q)>
   * [GBlame](https://github.com/bfabry/gblame) interacting with `git blame` <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/a2iiWjT7w_o)>
 
-### Language Plugins
+### Markup Language Plugins
+
+  * [LiTex](https://github.com/rschroll/litex) LaTeX compilation, previewing, and syncing <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/VyTQL2EY9pw)>
+  * [Markdown](https://github.com/MarcoPolo/lt-markdown) live editing <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/OpMuYMy9b-Q)>
+
+### Programming Language Plugins
 
   * [Ruby](https://github.com/existentialmutt/lt-ruby) <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/WcyCzOWdtjo)> ([another one plugin](https://github.com/darthdeus/LightTable-Ruby), see [discussion](https://groups.google.com/forum/#!searchin/light-table-discussion/ruby/light-table-discussion/e2mo0pfY4v4/OkCUJCcjyMsJ))
   * [Haskell](https://github.com/jetaggart/light-haskell) <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/ZxPJjITumJk)>
