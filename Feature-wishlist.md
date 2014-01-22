@@ -45,4 +45,4 @@ All of us came to LightTable from some other environment. Let's describe its kil
   * CoffeeScript
   * C/C++ <[discussion](https://groups.google.com/forum/#!msg/light-table-discussion/IZWv-84NU6g/tWyQtCRVAMkJ)>
   * Java
-  * PHP <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/Vqflv62bwVc)>
+  * <del>PHP</del> <ins>[work in progress](https://github.com/LightTable/LightTable/wiki#plugins)</ins>
