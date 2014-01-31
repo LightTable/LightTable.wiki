@@ -40,6 +40,7 @@ All of us came to LightTable from some other environment. Let's describe its kil
   * <del>Ruby</del> <ins>[work in progress](https://github.com/LightTable/LightTable/wiki#plugins)</ins>
   * <del>Haskell</del> <ins>[work in progress](https://github.com/LightTable/LightTable/wiki#plugins)</ins>
   * F#
+  * C#
   * R: someone interested in this?
   * Lua: same as above?
   * CoffeeScript
