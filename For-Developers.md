@@ -10,7 +10,7 @@ Consider to check out [the David Nolen's tutorial](http://swannodette.github.io/
 
 * Introduction to BOT: [The IDE as a value](http://www.chris-granger.com/2013/01/24/the-ide-as-data/)
 * Official [README](https://github.com/LightTable/LightTable/blob/master/README.md)
-* Helpful LT [discussion topik](https://groups.google.com/forum/#!topic/light-table-discussion/T3DhzWhabok).
+* Helpful LT [discussion topic](https://groups.google.com/forum/#!topic/light-table-discussion/T3DhzWhabok).
 
 ## Plugin creating
 
