@@ -47,3 +47,4 @@ All of us came to LightTable from some other environment. Let's describe its kil
   * C/C++ <[discussion](https://groups.google.com/forum/#!msg/light-table-discussion/IZWv-84NU6g/tWyQtCRVAMkJ)>
   * Java
   * <del>PHP</del> <ins>[work in progress](https://github.com/LightTable/LightTable/wiki#plugins)</ins>
+  * TypeScript
