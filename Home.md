@@ -18,7 +18,7 @@ For *not yet implemented* plugins see [wishlist](https://github.com/LightTable/L
   * [AltTab](https://github.com/eldargab/LT-AltTab)-like navigation between tabs <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/Vqflv62bwVc)>
   * [Opener](https://github.com/eldargab/LT-Opener) helps to open terminals, dirs and files <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/B_xzw-b_juY)>
   * [lt-tmux](https://github.com/MarcoPolo/lt-tmux) a plugin for sending text to a tmux session <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/HWYf0rXdulE)>
-  * [Vim-Focus](https://github.com/mmower/vim-focus) automatically switch to Vim's normal-mode on focus loosing <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/p_D9_g70L6Q)>
+  * [Vim-Focus](https://github.com/mmower/vim-focus) automatically switch to Vim's normal-mode on loss of focus <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/p_D9_g70L6Q)>
   * [GBlame](https://github.com/bfabry/gblame) interacting with `git blame` <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/a2iiWjT7w_o)>
 
 ### Markup Language Plugins
