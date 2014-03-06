@@ -32,6 +32,7 @@ All of us came to LightTable from some other environment. Let's describe its kil
 ### Vim
 ### SublimeText
   * multiple cursors / column edit / ctrl-d to select text matching selection, etc
+    * Relevant: the [next major release of CodeMirror](http://codemirror.net/4/doc/upgrade_v4.html) will have multiple-selection support.
   * Go to definition anywhere in project with fuzzy complete
 
 ### Jetbrains/Eclipse/Netbeans, etc
