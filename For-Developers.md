@@ -23,3 +23,6 @@ Consider to check out [the David Nolen's tutorial](http://swannodette.github.io/
 
 ### Making plugin in JS
 *some info here..*
+
+### "How do I do this?"
+[[How do I do this?]]
