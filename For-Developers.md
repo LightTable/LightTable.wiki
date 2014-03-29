@@ -1,6 +1,6 @@
 ## Essential ClojureScript
 
-LightTable is writen in [ClojureScript](http://clojure.org/clojurescript). 
+LightTable is written in [ClojureScript](http://clojure.org/clojurescript). 
 
 Consider to check out [the David Nolen's tutorial](http://swannodette.github.io/2014/01/15/clojurescript-for-light-table-users/) before digging into LT's core.
 
