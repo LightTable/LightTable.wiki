@@ -20,6 +20,7 @@ Consider to check out [the David Nolen's tutorial](http://swannodette.github.io/
 * Jakub Arnold [plugin creating tutorial](http://blog.jakubarnold.cz/light-table-plugin-tutorial).
 * [Guidelines for building eval for a language](https://groups.google.com/d/msg/light-table-discussion/Dg0ldzLx4F4/AYNiYCLwhlwJ)
 * [Example Plugin for communicating with a background process](https://github.com/mads379/lt-ocaml/tree/ehco-server-example)
+* Developing a Groovy Light Table client ([1](http://codewader.blogspot.no/2014/02/a-groovy-light-table-client-step-1.html), [2](http://codewader.blogspot.no/2014/02/a-groovy-light-table-client-step-2.html), [3](http://codewader.blogspot.no/2014/05/a-groovy-light-table-client-step-3.html)) by Magnus Rundberget
 * To debug LightTable use the *dev-inspector* on command. More info [here](https://groups.google.com/forum/#!searchin/light-table-discussion/debugger/light-table-discussion/UuY5YeCxeEU/BUk3Wer7fLIJ)
 
 ### Making plugin in JS
