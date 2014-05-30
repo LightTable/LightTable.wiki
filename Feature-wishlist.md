@@ -36,6 +36,9 @@ All of us came to LightTable from some other environment. Let's describe its kil
   * Go to definition anywhere in project with fuzzy complete
 
 ### Jetbrains/Eclipse/Netbeans, etc
+  * Find usages (IntelliJ)
+  * Jump to source definition (including for libs and core)
+  * recently open files panel
 
 ## Language plugins
 
