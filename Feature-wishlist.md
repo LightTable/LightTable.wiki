@@ -31,6 +31,7 @@ All of us came to LightTable from some other environment. Let's describe its kil
 
 ### Vim
 ### SublimeText
+  * minimap sidebar [closed bug report](https://github.com/LightTable/LightTable/issues/781)
   * multiple cursors / column edit / ctrl-d to select text matching selection, etc
     * Relevant: the [next major release of CodeMirror](http://codemirror.net/4/doc/upgrade_v4.html) will have multiple-selection support.
   * Go to definition anywhere in project with fuzzy complete
