@@ -20,7 +20,7 @@ Most desired features may be implemented as [LightTable plugins](https://github.
   * Bookmark facility (the ability to bookmark a line in a file and save it in a workspace)
   * Merge mode (merging/diffing files inside LT)
   * [Editorconfig](http://editorconfig.org/) plugin
-
+  * [Rectangles](http://www.gnu.org/software/emacs/manual/html_node/emacs/Rectangles.html)
 ## Inspired by
 
 All of us came to LightTable from some other environment. Let's describe its killer features you can't live without so someone consider porting it to LT.
