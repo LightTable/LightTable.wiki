@@ -6,13 +6,13 @@ http://www.lighttable.com/
 
 ### Install dependencies
 
-Start LT. Open a new file by pressing `Ctrl-N`
+Start LightTable, and open a new file by pressing `Ctrl-N`
 
 Set syntax to Clojure (`Ctrl-Space` to open the command bar, then type/select 'Set editor syntax', type/select Clojure)
 
 type (+ 1 2) `Ctrl-Enter` (`Cmd-Return` on Mac)
 
-This will tell LT to install dependencies. Then eval that expression.
+This will tell LightTable to install dependencies. Then eval that expression.
 
 ### Start a instarepl
 
@@ -25,6 +25,15 @@ type "repl" in the command search box, select one item to run it:
 instarepl currently only works for clojure files (.clj).
 
 ### User settings
+You can access user settings by opening the Commands menu (Ctrl + Space) and typing `Settings: `. The following items should appear in the menu:
+
+* Settings: User keymaps
+* Settings: User behaviors
+* Settings: Default keymaps
+* Settings: Default behaviors
+* Settings: Workspace behaviors
+
+Additionally, you can access the same settings files directly by navigating to them in the following locations:
 
   * Mac: `~/Library/Application Support/LightTable/settings/`
   * Linux: `~/.config/LightTable/settings/`
@@ -49,7 +58,7 @@ You may want to
   * To change various settings type Ctrl-Space `Settings: User behaviors`
 
     * Change a theme by editing the string theme name in (:lt.objs.style/set-theme "default") for example (:lt.objs.style/set-theme "ibdknox")
-    * Try vim mode by adding (:lt.plugins.vim/activate-vim)
+    * Try vim mode by adding (:lt.plugins.vim/activate-vim) (Note: The Vim plugin must be installed. See [this article](https://groups.google.com/forum/?fromgroups#!topic/light-table-discussion/TuJmH5Bpo2c) for details.)
     * Try emacs mode by adding (:lt.plugins.emacs/activate-emacs)
     * Contribute to this wiki page. Questions and updates welcome.
 
