@@ -21,7 +21,7 @@ Most desired features may be implemented as [LightTable plugins](https://github.
   * Merge mode (merging/diffing files inside LT)
   * [Editorconfig](http://editorconfig.org/) plugin
   * [Rectangles](http://www.gnu.org/software/emacs/manual/html_node/emacs/Rectangles.html)
-
+  * Plugin for [fossil](http://www.fossil-scm.org/index.html/doc/tip/www/fossil-v-git.wiki)
 
 ## Inspired by
 
