@@ -2,9 +2,9 @@
 
 LightTable is written in [ClojureScript](http://clojure.org/clojurescript). 
 
-Consider to check out [the David Nolen's tutorial](http://swannodette.github.io/2014/01/15/clojurescript-for-light-table-users/) before digging into LT's core.
+Consider checking out [David Nolen's tutorial](http://swannodette.github.io/2014/01/15/clojurescript-for-light-table-users/) before digging into LT's core.
 
-*More ClojureScript tutorials here?*
+For more about ClojureScript, [read its wiki](https://github.com/clojure/clojurescript/wiki).
 
 ## Internals
 
