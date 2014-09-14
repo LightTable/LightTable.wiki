@@ -20,7 +20,7 @@ Consider to check out [the David Nolen's tutorial](http://swannodette.github.io/
 * Jakub Arnold [plugin creating tutorial](http://blog.jakubarnold.cz/2014/01/13/light-table-plugin-tutorial.html).
 * Developing a Groovy Light Table client ([1](http://codewader.blogspot.no/2014/02/a-groovy-light-table-client-step-1.html), [2](http://codewader.blogspot.no/2014/02/a-groovy-light-table-client-step-2.html), [3](http://codewader.blogspot.no/2014/05/a-groovy-light-table-client-step-3.html) [4](http://codewader.blogspot.no/2014/05/a-groovy-light-table-client-step-4.html)) by Magnus Rundberget
 
-### "How do I ..."
+## "How do I ..."
 * [[Developer FAQ]]
 * [communicate with a background process](https://github.com/mads379/lt-ocaml/tree/ehco-server-example)
 * [build eval for a language](https://groups.google.com/d/msg/light-table-discussion/Dg0ldzLx4F4/AYNiYCLwhlwJ)
