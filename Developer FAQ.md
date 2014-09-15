@@ -23,10 +23,41 @@ example, see [its behavior](https://github.com/LightTable/Clojure/blob/d9ea2e5dc
 3. Eval clojure code with the custom :result-type. An eval call should look [like this](https://github.com/LightTable/Clojure/blob/d9ea2e5dc7a1b5254544cbaaf5ba4b4802aa43e4/src/lt/plugins/clojure.cljs#L106-L111). For example, a behavior triggered by `:editor.eval.clj.result.mine` would have the following eval call:
 
 ```clojurescript
-(object/raise lt.plugins.clojure/clj-lang :eval!
-              {:origin editor
-               :info (assoc (@editor :info)
-                      :meta {:result-type :mine}
-                      :code "(inc 41)")})
+(lt.object/raise lt.plugins.clojure/clj-lang :eval!
+                {:origin editor
+                 :info (assoc (@editor :info)
+                        :meta {:result-type :mine}
+                        :code "(inc 41)")})
 ```
 
+### How do I read and write files?
+
+Use `lt.objs.files/open-sync` and `lt.objs.files/save` respectively. For example:
+
+```clojurescript
+(lt.objs.files/save "example.edn" "{:amazong true}")
+(lt.objs.files/open-sync "example.edn")
+```
+
+### How do I copy to and paste from the system clipboard?
+
+Use `lt.objs.platform/copy` and lt.objs.platform/paste` respectively.
+
+### How do I make an HTTP request?
+
+LightTable ships with the [NodeJS http lib](http://nodejs.org/api/http.html). Here's an example fn that makes a GET request and calls a fn on the resulting body:
+
+```clojurescript
+(defn GET [url cb]
+  (let [body (goog.string.StringBuffer. "")
+        req (.get (js/require "http") url
+                  (fn [resp]
+                    (.on resp "data" (fn [data]
+                                       (.append body data)))
+                    (.on resp "end" (fn []
+                                      (cb (.toString body))))))]
+    (.on req "error" (fn [err]
+                       (println "Request" url "failed with:" (.-message err))))) )
+
+(GET "http://www.lighttable.com" #(println "BODY" %))
+```
