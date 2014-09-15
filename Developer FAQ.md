@@ -12,3 +12,21 @@
 
 Use the `:dev-inspector command. More info [here](https://groups.google.com/forum/#!searchin/light-table-discussion/debugger/light-table-discussion/UuY5YeCxeEU/BUk3Wer7fLIJ)
 
+### Within a command, how do I eval clojure code and and call a function on its result?
+
+1. Create a behavior with a trigger named `:editor.eval.clj.result.RESULT_TYPE`.
+Give RESULT_TYPE a unique name ([here are existing result-types](https://github.com/LightTable/Clojure/blob/d9ea2e5dc7a1b5254544cbaaf5ba4b4802aa43e4/src/lt/plugins/clojure.cljs#L320-L367)). The behavior's `:reaction` will get the eval result as the second argument. For an example behavior, see [statusbar :result-type](https://github.com/LightTable/Clojure/blob/d9ea2e5dc7a1b5254544cbaaf5ba4b4802aa43e4/src/lt/plugins/clojure.cljs#L331-L340).
+
+2. Add the behavior's unique name to the :editor.clj tag in a behaviors file. For the statusbar
+example, see [its behavior](https://github.com/LightTable/Clojure/blob/d9ea2e5dc7a1b5254544cbaaf5ba4b4802aa43e4/clojure.behaviors#L67).
+
+3. Eval clojure code with the custom :result-type. An eval call should look [like this](https://github.com/LightTable/Clojure/blob/d9ea2e5dc7a1b5254544cbaaf5ba4b4802aa43e4/src/lt/plugins/clojure.cljs#L106-L111). For example, a behavior triggered by `:editor.eval.clj.result.mine` would have the following eval call:
+
+```clojurescript
+(object/raise lt.plugins.clojure/clj-lang :eval!
+              {:origin editor
+               :info (assoc (@editor :info)
+                      :meta {:result-type :mine}
+                      :code "(inc 41)")})
+```
+
