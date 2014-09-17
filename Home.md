@@ -11,7 +11,7 @@
 
 ## Plugins
 
-For *not yet implemented* plugins see [wishlist](https://github.com/LightTable/LightTable/wiki/Feature-wishlist)
+[official json list](http://plugins.lighttable.com/) and [prettier list of plugins](http://ltplugins.herokuapp.com/). For *not yet implemented* plugins see [wishlist](https://github.com/LightTable/LightTable/wiki/Feature-wishlist)
 
   * [Claire](https://github.com/joshuafcole/claire) Fuzzy File Finder <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/fP2snRIbT28)> *has JS guts*
   * [Recall](https://github.com/joshuafcole/recall) Workspace persistance *JS guts too*
@@ -32,6 +32,10 @@ For *not yet implemented* plugins see [wishlist](https://github.com/LightTable/L
   * [Haskell](https://github.com/jetaggart/light-haskell) <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/ZxPJjITumJk)>
   * [PHP](https://github.com/letharion/LightTable-PHP) <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/Vqflv62bwVc)>
   * [Go](https://github.com/toqueteos/LightTable-Go) <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/Y0AyN4wtqXc)>
+  * [Perl](https://github.com/utsukushii/LT-Perl)
+  * [Julia](https://github.com/one-more-minute/Juno-LT)
+  * [F#](https://github.com/enricosada/LightTable-FSharp)
+  * [Groovy](https://github.com/rundis/LightTable-Groovy)
 
 ## OS Distributions Package
 - Arch Linux AUR: https://aur.archlinux.org/packages/lighttable/
