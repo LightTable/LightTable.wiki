@@ -10,7 +10,7 @@
 
 ### How do I inspect any html element in Light Table?
 
-Use the `:dev-inspector command. More info [here](https://groups.google.com/forum/#!searchin/light-table-discussion/debugger/light-table-discussion/UuY5YeCxeEU/BUk3Wer7fLIJ)
+Use the `:dev-inspector` command. More info [here](https://groups.google.com/forum/#!searchin/light-table-discussion/debugger/light-table-discussion/UuY5YeCxeEU/BUk3Wer7fLIJ)
 
 ### Within a command, how do I eval clojure code and and call a function on its result?
 
