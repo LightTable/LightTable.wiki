@@ -15,3 +15,11 @@ Update ./lighttable/project.clj by adding/changing :dependencies \[\[org.clojure
   nREPL server started on port 59305 on host 127.0.0.1
   ```
 3. Using the command bar, execute the command `Connect: Add Connection`. Select the `Clojure (remote nREPL)` connection and specify the port from your repl session. For the above example this would be `localhost:59305`.
+
+## How do I load custom javascript files on startup?
+
+Use the `lt.objs.plugins/load-js` behavior to load javascript files. For example:
+
+```clojurescript
+:app [(:lt.objs.plugins/load-js ["/Users/me/full/path/to/my.js"])]
+```
