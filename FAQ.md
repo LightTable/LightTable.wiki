@@ -18,8 +18,16 @@ Update ./lighttable/project.clj by adding/changing :dependencies \[\[org.clojure
 
 ## How do I load custom javascript files on startup?
 
-Use the `lt.objs.plugins/load-js` behavior to load javascript files. For example:
+Add a `lt.objs.plugins/load-js` behavior to your `user.behaviors` to load javascript files. For example:
 
 ```clojurescript
 :app [(:lt.objs.plugins/load-js ["/Users/me/full/path/to/my.js"])]
+```
+
+## How do I define a custom file type?
+
+Add a `:lt.objs.files/file-types` behavior to your `user.behaviors`. For example, to define a filetype `.foo`:
+
+```clojurescript
+:files [(:lt.objs.files/file-types [{:name "foo" :exts [:foo] :mime "text/x-foo" :tags [:editor.foo]}] )]
 ```
