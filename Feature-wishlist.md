@@ -23,6 +23,7 @@ Most desired features may be implemented as [LightTable plugins](https://github.
   * [Rectangles](http://www.gnu.org/software/emacs/manual/html_node/emacs/Rectangles.html)
   * Plugin for [fossil](http://www.fossil-scm.org/index.html/doc/tip/www/fossil-v-git.wiki)
   * Print a given tab
+  * [Scrollbar search highlighter](https://github.com/LightTable/LightTable/issues/1575)
 
 ## Inspired by
 
