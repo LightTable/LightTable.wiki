@@ -2,7 +2,8 @@
 
 _Please_ keep this list up to date.
 
-* `beginner` - Tasks that are well suited for contributors new to cljs and/or LT
+* `task` - A non-coding chore
+* `beginner` - Issues that are well suited for contributors new to cljs and/or LT
 * `UI` (functionality) - Visual issues - usually css
 * `experience` (misc) - "paper cut" issues which typically aren't serious but can be frustrating
 * `crash` (misc)
