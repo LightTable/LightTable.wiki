@@ -2,6 +2,7 @@
 
 _Please_ keep this list up to date.
 
+* `feature` - Feature work that will eventually land in a milestone
 * `task` - A non-coding chore
 * `beginner` - Issues that are well suited for contributors new to cljs and/or LT
 * `UI` (functionality) - Visual issues - usually css
