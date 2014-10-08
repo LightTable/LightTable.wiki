@@ -3,7 +3,7 @@
 _Please_ keep this list up to date.
 
 * `UI` (functionality) - Visual issues - usually css
-* `experience` (misc) - ?
+* `experience` (misc) - "paper cut" issues which typically aren't serious but can be frustrating
 * `crash` (misc)
 * `plugin` (functionality)
 * `python` (language)
