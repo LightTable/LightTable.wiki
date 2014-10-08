@@ -1,5 +1,6 @@
   * [[For Users]]
   * [[For Developers]]
+  * [[For Contributors]]
   * [[Feature Wishlist]]
 
 ## How Tos
