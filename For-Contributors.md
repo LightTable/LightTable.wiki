@@ -17,3 +17,4 @@ _Please_ keep this list up to date.
 * `linux` (platform)
 * `mac` (platform)
 * `windows` (platform)
+* `triaged` - stale issues that were closed due to staleness
