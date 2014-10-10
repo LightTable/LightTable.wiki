@@ -20,6 +20,7 @@ Most desired features may be implemented as [LightTable plugins](https://github.
   * Plugin for [fossil](http://www.fossil-scm.org/index.html/doc/tip/www/fossil-v-git.wiki)
   * Print a given tab
   * [Scrollbar search highlighter](https://github.com/LightTable/LightTable/issues/1575)
+  * Ability to cut-and-paste an Instarepl session (code + results) to a text file
 
 ## Done
 
