@@ -1,6 +1,6 @@
 ## Intro
 
-Hello! If you would like to contribute, be sure to check out [these issues](https://github.com/LightTable/LightTable/issues?q=is%3Aopen+is%3Aissue+label%3Abeginner). They are aimed at first-time contributors. We'd love to have you :) Feel free to ping a contributor and we'll do our best to help.
+Hello! If you would like to contribute, check out [these LightTable issues](https://github.com/LightTable/LightTable/issues?q=is%3Aopen+is%3Aissue+label%3Abeginner) or [documentation issues](https://github.com/LightTable/docs.lighttable.com/issues). They are aimed at first-time contributors. We'd love to have you :) Feel free to ping a contributor and we'll do our best to help.
 
 ## Docs
 
