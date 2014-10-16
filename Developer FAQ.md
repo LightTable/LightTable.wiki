@@ -12,7 +12,7 @@
 
 Use the `:dev-inspector` command. More info [here](https://groups.google.com/forum/#!searchin/light-table-discussion/debugger/light-table-discussion/UuY5YeCxeEU/BUk3Wer7fLIJ)
 
-### Within a command, how do I eval clojure code and and call a function on its result?
+### Within a command, how do I eval clojure code and call a function on its result?
 
 1. Create a behavior with a trigger named `:editor.eval.clj.result.RESULT_TYPE`.
 Give RESULT_TYPE a unique name ([here are existing result-types](https://github.com/LightTable/Clojure/blob/d9ea2e5dc7a1b5254544cbaaf5ba4b4802aa43e4/src/lt/plugins/clojure.cljs#L320-L367)). The behavior's `:reaction` will get the eval result as the second argument. For an example behavior, see [statusbar :result-type](https://github.com/LightTable/Clojure/blob/d9ea2e5dc7a1b5254544cbaaf5ba4b4802aa43e4/src/lt/plugins/clojure.cljs#L331-L340).
@@ -41,7 +41,7 @@ Use `lt.objs.files/open-sync` and `lt.objs.files/save` respectively. For example
 
 ### How do I copy to and paste from the system clipboard?
 
-Use `lt.objs.platform/copy` and lt.objs.platform/paste` respectively.
+Use `lt.objs.platform/copy` and `lt.objs.platform/paste` respectively.
 
 ### How do I make an HTTP request?
 
