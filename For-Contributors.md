@@ -11,15 +11,17 @@ When helping users, please consider updating the [[FAQ]] and [[Developer FAQ]]. 
 
 _Please_ keep this list up to date.
 
+* `instarepl` - Should move to Clojure plugin at some point
+* `clojure` - Should move to Clojure plugin at some point
 * `update-cm` - Will be resolved once cm is updated
 * `enhancement` - Interesting feature suggestion which isn't on the roadmap but welcome
 * `feature` - Feature work that will eventually land in a milestone
 * `task` - A non-coding chore
 * `beginner` - Issues that are well suited for contributors new to cljs and/or LT
 * `UI` (functionality) - Visual issues - usually css
-* `experience` (misc) - "paper cut" issues which typically aren't serious but can be frustrating
-* `crash` (misc)
 * `plugin` (functionality)
+* `experience` - "paper cut" issues which typically aren't serious but can be frustrating
+* `crash` - crash-inducing bugs
 * `python` (language)
 * `nw` (dependency) - node-webkit
 * `cm` (dependency) - code-mirror
