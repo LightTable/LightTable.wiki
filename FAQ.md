@@ -47,3 +47,24 @@ Add the following to your user.keymap:
                           "backspace" [:editor.backspace-pair
                                        :editor.backspace-indent]}}
 ```
+
+## How do I load custom css at startup?
+
+Put your css in a file and insert the `:lt.objs.plugins/load-css` into your user.behaviors:
+
+```clojurescript
+...
+{:app [ ...
+       (:lt.objs.plugins/load-css "/full/path/to/my.css")]}
+```
+
+
+## How do I load custom js at startup?
+
+Put your css in a file and insert the `:lt.objs.plugins/load-js` into your user.behaviors:
+
+```clojurescript
+...
+{:app [ ...
+       (:lt.objs.plugins/load-js "/full/path/to/my.js" true)]}
+```
