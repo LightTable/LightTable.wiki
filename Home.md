@@ -29,7 +29,7 @@
 
 ### Programming Language Plugins
 
-  * [Ruby](https://github.com/existentialmutt/lt-ruby) <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/WcyCzOWdtjo)> ([another one plugin](https://github.com/darthdeus/LightTable-Ruby), see [discussion](https://groups.google.com/forum/#!searchin/light-table-discussion/ruby/light-table-discussion/e2mo0pfY4v4/OkCUJCcjyMsJ))
+ * [Ruby](https://github.com/existentialmutt/lt-ruby) <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/WcyCzOWdtjo)> ([another one plugin](https://github.com/darthdeus/LightTable-Ruby), see [discussion](https://groups.google.com/forum/#!searchin/light-table-discussion/ruby/light-table-discussion/e2mo0pfY4v4/OkCUJCcjyMsJ))
   * [Haskell](https://github.com/jetaggart/light-haskell) <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/ZxPJjITumJk)>
   * [PHP](https://github.com/letharion/LightTable-PHP) <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/Vqflv62bwVc)>
   * [Go](https://github.com/toqueteos/LightTable-Go) <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/Y0AyN4wtqXc)>
@@ -37,6 +37,7 @@
   * [Julia](https://github.com/one-more-minute/Juno-LT)
   * [F#](https://github.com/enricosada/LightTable-FSharp)
   * [Groovy](https://github.com/rundis/LightTable-Groovy)
+  * [CoffeeScript](https://github.com/davecoates/lt-coffeescript)
 
 ## OS Distributions Package
 - Arch Linux AUR: https://aur.archlinux.org/packages/lighttable/
