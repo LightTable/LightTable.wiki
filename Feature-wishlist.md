@@ -51,14 +51,9 @@ All of us came to LightTable from some other environment. Let's describe its kil
 
 ## Language plugins
 
-  * <del>Ruby</del> <ins>[work in progress](https://github.com/LightTable/LightTable/wiki#plugins)</ins>
-  * <del>Haskell</del> <ins>[work in progress](https://github.com/LightTable/LightTable/wiki#plugins)</ins>
-  * F#
   * C#
   * R: someone interested in this?
   * Lua: same as above?
-  * CoffeeScript
   * C/C++ <[discussion](https://groups.google.com/forum/#!msg/light-table-discussion/IZWv-84NU6g/tWyQtCRVAMkJ)>
   * Java
-  * <del>PHP</del> <ins>[work in progress](https://github.com/LightTable/LightTable/wiki#plugins)</ins>
   * TypeScript
