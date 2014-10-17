@@ -11,6 +11,7 @@ When helping users, please consider updating the [[FAQ]] and [[Developer FAQ]]. 
 
 _Please_ keep this list up to date.
 
+* `nodejs`
 * `instarepl` - Should move to Clojure plugin at some point
 * `clojure` - Should move to Clojure plugin at some point
 * `update-cm` - Will be resolved once cm is updated
