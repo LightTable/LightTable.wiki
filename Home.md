@@ -26,6 +26,8 @@
 
   * [LiTex](https://github.com/rschroll/litex) LaTeX compilation, previewing, and syncing <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/VyTQL2EY9pw)>
   * [Markdown](https://github.com/MarcoPolo/lt-markdown) live editing <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/OpMuYMy9b-Q)>
+  * [Stylus](https://github.com/joshuafcole/LT-Stylus)
+  * [SCSS](https://github.com/lambdahands/lt-scss)
 
 ### Programming Language Plugins
 
