@@ -31,3 +31,19 @@ Add a `:lt.objs.files/file-types` behavior to your `user.behaviors`. For example
 ```clojurescript
 :files [(:lt.objs.files/file-types [{:name "foo" :exts [:foo] :mime "text/x-foo" :tags [:editor.foo]}] )]
 ```
+
+## How do I prevent LightTable from automatically filling in the pair to `([{"`?
+
+Add the following to your user.keymap:
+
+```clojurescript
+ :- {:editor.keys.normal {"\"" [(:editor.repeat-pair "\"")]
+                          "(" [(:editor.open-pair "(")]
+                          ")" [(:editor.close-pair ")")]
+                          "[" [(:editor.open-pair "[")]
+                          "{" [(:editor.open-pair "{")]
+                          "]" [(:editor.close-pair "]")]
+                          "}" [(:editor.close-pair "}")]
+                          "backspace" [:editor.backspace-pair
+                                       :editor.backspace-indent]}}
+```
