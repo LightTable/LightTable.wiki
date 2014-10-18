@@ -11,6 +11,7 @@ When helping users, please consider updating the [[FAQ]] and [[Developer FAQ]]. 
 
 _Please_ keep this list up to date.
 
+* `keybinding`
 * `proxy` - Issues caused by proxies
 * `nodejs`
 * `instarepl` - Should move to Clojure plugin at some point
