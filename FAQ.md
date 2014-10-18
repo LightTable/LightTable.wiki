@@ -55,3 +55,12 @@ Add the following to your user.keymap:
                           "backspace" [:editor.backspace-pair
                                        :editor.backspace-indent]}}
 ```
+
+## How do I turn off LT's autopolling?
+
+Add the following behaviors to respective sections in your `user.behaviors`:
+
+```clojurescript
+:+ {:app [:lt.objs.metrics/disable-metrics]}
+:- {:app [:lt.objs.deploy/check-version]}
+```
