@@ -11,9 +11,10 @@ When helping users, please consider updating the [[FAQ]] and [[Developer FAQ]]. 
 
 _Please_ keep this list up to date.
 
+* `proxy` - Issues caused by proxies
 * `nodejs`
 * `instarepl` - Should move to Clojure plugin at some point
-* `clojure` - Should move to Clojure plugin at some point
+* `clojure` - Clojure and clojurescript issues that should move to Clojure plugin at some point
 * `update-cm` - Will be resolved once cm is updated
 * `enhancement` - Interesting feature suggestion which isn't on the roadmap but welcome
 * `feature` - Feature work that will eventually land in a milestone
