@@ -24,6 +24,14 @@ Add a `lt.objs.plugins/load-js` behavior to your `user.behaviors` to load javasc
 :app [(:lt.objs.plugins/load-js ["/Users/me/full/path/to/my.js"])]
 ```
 
+## How do I load custom css files at startup?
+
+Put your css in a file and insert the `:lt.objs.plugins/load-css` into your user.behaviors:
+
+```clojurescript
+:app [(:lt.objs.plugins/load-css "/full/path/to/my.css")]
+```
+
 ## How do I define a custom file type?
 
 Add a `:lt.objs.files/file-types` behavior to your `user.behaviors`. For example, to define a filetype `.foo`:
@@ -46,25 +54,4 @@ Add the following to your user.keymap:
                           "}" [(:editor.close-pair "}")]
                           "backspace" [:editor.backspace-pair
                                        :editor.backspace-indent]}}
-```
-
-## How do I load custom css at startup?
-
-Put your css in a file and insert the `:lt.objs.plugins/load-css` into your user.behaviors:
-
-```clojurescript
-...
-{:app [ ...
-       (:lt.objs.plugins/load-css "/full/path/to/my.css")]}
-```
-
-
-## How do I load custom js at startup?
-
-Put your css in a file and insert the `:lt.objs.plugins/load-js` into your user.behaviors:
-
-```clojurescript
-...
-{:app [ ...
-       (:lt.objs.plugins/load-js "/full/path/to/my.js" true)]}
 ```
