@@ -64,3 +64,45 @@ Add the following behaviors to respective sections in your `user.behaviors`:
 :+ {:app [:lt.objs.metrics/disable-metrics]}
 :- {:app [:lt.objs.deploy/check-version]}
 ```
+
+## How do I show inline docs for current word?
+
+Right click it and choose `Show docs`.  Alternatively, use `Ctrl-d` which is bound to toggle docs.
+
+## How do I configure Paredit with Vim mode?
+
+
+Add the following snippet to `Settings: User keymap`.
+
+```clojure
+{:+ {
+     ...
+     :editor.keys.vim.normal {">" [:paredit.grow.right]
+                              "<" [:paredit.shrink.right]
+                              "cmd-shift-," [:paredit.shrink.left]
+                              "cmd-shift-." [:paredit.grow.left]}}}
+```
+
+## How do I hide the intro page?
+
+
+Add the following to `Settings: User behaviors`.
+
+```clojure
+{:- {
+     ...
+     :app [:lt.objs.intro/show-intro]}}
+```
+
+## How do I get rid of the menubar at the top?
+
+Add the following to `Settings: User behaviors`.
+
+```clojure
+{:- {
+     ...
+     :app [:lt.objs.menu/create-menu
+           :lt.objs.menu/set-menu]
+     :window [:lt.objs.menu/set-menu]}}
+```
+

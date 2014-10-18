@@ -3,12 +3,9 @@
   * [[For Contributors]]
   * [[Feature Wishlist]]
 
-## How Tos
-  * [General FAQ](https://github.com/LightTable/LightTable/wiki/FAQ)
-  * [[How To: Show inline docs for an element]]
-  * [[How To: Configure Paredit with Vim mode]]
-  * [[How To: Hide intro page]]
-  * [[How To: Get rid of the menubar at the top]]
+## FAQs
+  * [User FAQ](https://github.com/LightTable/LightTable/wiki/FAQ)
+  * [[Developer FAQ]]
 
 ## Plugins
 
