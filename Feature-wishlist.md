@@ -18,7 +18,7 @@ Most desired features may be implemented as [LightTable plugins](https://github.
   * [Editorconfig](http://editorconfig.org/) plugin
   * [Rectangles](http://www.gnu.org/software/emacs/manual/html_node/emacs/Rectangles.html)
   * Plugin for [fossil](http://www.fossil-scm.org/index.html/doc/tip/www/fossil-v-git.wiki)
-  * Print a given tab
+  * Print a given tab to a printer
   * [Scrollbar search highlighter](https://github.com/LightTable/LightTable/issues/1575)
   * Ability to cut-and-paste an Instarepl session (code + results) to a text file
 
