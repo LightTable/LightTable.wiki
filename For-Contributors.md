@@ -16,7 +16,7 @@ _Please_ keep this list up to date.
 * `nodejs`
 * `instarepl` - Should move to Clojure plugin at some point
 * `clojure` - Clojure and clojurescript issues that should move to Clojure plugin at some point
-* `update-cm` - Will be resolved once cm is updated
+* `fixed-upstream` - Will be resolved once dependency is updated.
 * `enhancement` - Interesting feature suggestion which isn't on the roadmap but welcome
 * `feature` - Feature work that will eventually land in a milestone
 * `task` - A non-coding chore
@@ -28,7 +28,7 @@ _Please_ keep this list up to date.
 * `python` (language)
 * `nw` (dependency) - node-webkit
 * `cm` (dependency) - code-mirror
-* `fixed in latest` (status)
+* `fixed-on-master`
 * `linux` (platform)
 * `mac` (platform)
 * `windows` (platform)
