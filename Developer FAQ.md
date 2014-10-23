@@ -61,3 +61,19 @@ LightTable ships with the [NodeJS http lib](http://nodejs.org/api/http.html). He
 
 (GET "http://www.lighttable.com" #(println "BODY" %))
 ```
+
+### How do I suppress git noise created by compiled js in a plugin repo?
+
+Treat a plugin's compiled js as a binary file with:
+
+```bash
+echo "*_compiled.js -diff\n*_compiled.js.map -diff" >> .git/info/attributes
+```
+
+Now anytime compiled js shows up in a diff or log you only see:
+
+    diff --git a/clojure_compiled.js b/clojure_compiled.js
+    index e8eb4ef..9f73576 100644
+    Binary files a/clojure_compiled.js and b/clojure_compiled.js differ
+
+To do this globally for git, see [this example](https://github.com/cldwalker/dotfiles/commit/49fd8145193db1074e5639fcd8baf25b5aee19ed).
