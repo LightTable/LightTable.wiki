@@ -25,7 +25,7 @@ _Please_ keep this list up to date.
 * `plugin` (functionality)
 * `experience` - "paper cut" issues which typically aren't serious but can be frustrating
 * `crash` - crash-inducing bugs
-* `python` (language)
+* `python` (language) - Should move to Pythong plugin at some point
 * `nw` (dependency) - node-webkit
 * `cm` (dependency) - code-mirror
 * `fixed-on-master`
