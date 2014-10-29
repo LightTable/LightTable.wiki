@@ -107,3 +107,12 @@ Add the following to `Settings: User behaviors`.
      :window [:lt.objs.menu/set-menu]}}
 ```
 
+## How do I customize my font?
+
+Add the following snippet to `Settings: User behaviors`.
+
+```clojurescript
+{:+ {
+    :app [(:lt.objs.style/font-settings "Courier New" "11")]}}
+```
+
