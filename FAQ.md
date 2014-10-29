@@ -1,5 +1,6 @@
 ## How can I configure my proxy?
-There is [an issue](https://github.com/LightTable/LightTable/issues/1094) about that
+
+Set the `$http_proxy` and `$https_proxy` environment variables. Support for this was added in [#1451](https://github.com/LightTable/LightTable/pull/1451).
 
 ## How do I set the default Clojure version when running Instarepl outside of the context of a Clojure project?
 
