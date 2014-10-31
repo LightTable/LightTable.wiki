@@ -11,9 +11,11 @@ When helping users, please consider updating the [[FAQ]] and [[Developer FAQ]]. 
 
 _Please_ keep this list up to date.
 
+* `bug` -Use for misc issues that have no distinguishing labels besides being a bug
+* `refactor` - Doesn't add or fix any functionality but does improve code quality
 * `keybinding`
-* `proxy` - Issues caused by proxies
-* `nodejs`
+* `nodejs` - Should move to Javascript plugin at some point
+* `blocked` - Blocked by another issue
 * `instarepl` - Should move to Clojure plugin at some point
 * `clojure` - Clojure and clojurescript issues that should move to Clojure plugin at some point
 * `fixed-upstream` - Will be resolved once dependency is updated.
@@ -28,7 +30,7 @@ _Please_ keep this list up to date.
 * `python` (language) - Should move to Pythong plugin at some point
 * `nw` (dependency) - node-webkit
 * `cm` (dependency) - code-mirror
-* `fixed-on-master`
+* `fixed-on-master` - For issues that have been fixed and will be closed once a release happens
 * `linux` (platform)
 * `mac` (platform)
 * `windows` (platform)
