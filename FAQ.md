@@ -116,6 +116,14 @@ Add the following snippet to `Settings: User behaviors`.
     :app [(:lt.objs.style/font-settings "Courier New" "11")]}}
 ```
 
+## How do I change the default font size or zoom level?
+
+```clojurescript
+{:+ {
+    ;; Increases the font size
+    :app [(:lt.objs.app/set-default-zoom-level 2)]}}
+```
+
 ## How do I style any element?
 
 Let's say you want to customize the console fonts. If you look for the console ui, [you'll see](https://github.com/LightTable/LightTable/blob/f2e4d3398f53cb6dc5dc54bb86a0782f3d1beab5/src/lt/objs/console.cljs#L78) its selector is `$('ul.console')`. If you pull up the [dev-inspector command](https://github.com/LightTable/LightTable/wiki/Developer-FAQ#how-do-i-inspect-any-html-element-in-light-table), you can [inspect the element and try some styles on it](https://www.dropbox.com/s/ozy2egb59tin69t/Screenshot%202014-10-29%2008.21.48.png?dl=0). Once you're satisfied with how it looks, transfer those styles to a css file and [load the css file](https://github.com/LightTable/LightTable/wiki/FAQ#how-do-i-load-custom-css-files-at-startup) at startup.
