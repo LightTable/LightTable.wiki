@@ -77,3 +77,7 @@ Now anytime compiled js shows up in a diff or log you only see:
     Binary files a/clojure_compiled.js and b/clojure_compiled.js differ
 
 To do this globally for git, see [this example](https://github.com/cldwalker/dotfiles/commit/49fd8145193db1074e5639fcd8baf25b5aee19ed).
+
+### How do I add post :init behavior to any object?
+
+When an object is created with `object/create`, object's are initialized with their `:init` and then behaviors that trigger off of `:object.instant` are called. For an example behavior, see the one for [:lt.objs.style/styles](https://github.com/LightTable/LightTable/blob/407e8a9f2395474c2494cb332a37df35d7ed5196/src/lt/objs/style.cljs#L55-L75). This means you can customize any object so tread carefully ;)
