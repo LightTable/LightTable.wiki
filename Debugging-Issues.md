@@ -1,0 +1,3 @@
+These are debugging tips gained from experience:
+
+* If user is having trouble connecting to a client, make sure related shell executables are on `$PATH` e.g. [#1640](https://github.com/LightTable/LightTable/issues/1640). A user's shell/terminal `$PATH` can be different than the one LightTable sees e.g. [#1623](https://github.com/LightTable/LightTable/issues/1623). This is determined by `js.process.env.PATH` in proc.cljs.
