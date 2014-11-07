@@ -2,6 +2,12 @@
 
 Hello! If you would like to contribute, check out [these LightTable issues](https://github.com/LightTable/LightTable/issues?q=is%3Aopen+is%3Aissue+label%3Abeginner) or [some documentation issues](https://github.com/LightTable/docs.lighttable.com/issues). They are aimed at first-time contributors. We'd love to have you :) Feel free to ping a contributor and we'll do our best to help.
 
+## Answering Issues
+
+TODO
+
+For debugging tips, see [[Debugging Issues]].
+
 ## Docs
 
 When helping users, please consider updating the [[FAQ]] and [[Developer FAQ]]. The FAQ is for general user questions and rarely exposes LT's guts. The Developer-FAQ is for questions about LT's guts. The user FAQ page will eventually merge into the offical docs as [outlined in this issue](https://github.com/LightTable/docs.lighttable.com/issues/5)
