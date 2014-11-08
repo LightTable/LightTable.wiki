@@ -1,12 +1,23 @@
 ## Intro
 
-Hello! If you would like to contribute, check out [these LightTable issues](https://github.com/LightTable/LightTable/issues?q=is%3Aopen+is%3Aissue+label%3Abeginner) or [some documentation issues](https://github.com/LightTable/docs.lighttable.com/issues). They are aimed at first-time contributors. We'd love to have you :) Feel free to ping a contributor and we'll do our best to help.
+Hello! Thanks for your interest in LightTable. Things you can do to make LightTable even more awesome:
+
+* `Answering issues`: See the [section below](#answering-issues)
+* `Code contributions`: If it's your first time contributing, we'd love to have you :). Please read [CONTRIBUTING.md](https://github.com/LightTable/LightTable/blob/master/CONTRIBUTING.md) if you haven't. See [these issues](https://github.com/LightTable/LightTable/issues?q=is%3Aopen+is%3Aissue+label%3Abeginner) that are ready to be worked on. Feel free to ping a contributor if you need help along the way.
+* `Improving docs`: Check out [these documentation issues](https://github.com/LightTable/docs.lighttable.com/issues). Reading the [official docs](http://docs.lighttable.com/) and checking for errors, typos, etc. would also be great.
 
 ## Answering Issues
 
-TODO
+Check out [new issues](https://github.com/LightTable/LightTable/issues?q=is%3Aissue+is%3Aopen+comments%3A0+no%3Aassignee) that need an answer.
+Also check out this [backlog of older issues](https://github.com/LightTable/LightTable/issues?q=is%3Aissue+is%3Aopen+no%3Alabel) that need some love.
 
-For debugging tips, see [[Debugging Issues]].
+When answering an issue:
+
+* Strive to reproduce errors. If something isn't reproducible, let the user know. Reproducing is often half the battle.
+* If an issue is reproducible, ping @LightTable/committers so we can label it and look into it. You're welcome to look into it as well :)
+* If an issue is resolved, encourage the user to close or ping @LightTable/commiters.
+* Be friendly and respectful.
+* For difficult issues, see [[Debugging Issues]]. Feel free to add to it as well.
 
 ## Docs
 
