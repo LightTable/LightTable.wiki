@@ -1,6 +1,6 @@
 ## Intro
 
-Hello! Thanks for your interest in LightTable. Things you can do to make LightTable even more awesome:
+Hello! Thanks for your interest in LightTable. Things you can do to make LightTable even more awesome :sunrise: :koala: :exclamation::
 
 * `Answering issues`: See the [section below](#answering-issues)
 * `Code contributions`: If it's your first time contributing, we'd love to have you :). Please read [CONTRIBUTING.md](https://github.com/LightTable/LightTable/blob/master/CONTRIBUTING.md) if you haven't. See [these issues](https://github.com/LightTable/LightTable/issues?q=is%3Aopen+is%3Aissue+label%3Abeginner) that are ready to be worked on. Feel free to ping a contributor if you need help along the way.
