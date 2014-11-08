@@ -1,10 +1,6 @@
 ## Intro
 
-Hello! Thanks for your interest in LightTable. Things you can do to make LightTable even more awesome :sunrise: :koala: :exclamation::
-
-* `Answering issues`: See the [section below](#answering-issues)
-* `Code contributions`: If it's your first time contributing, we'd love to have you :). Please read [CONTRIBUTING.md](https://github.com/LightTable/LightTable/blob/master/CONTRIBUTING.md) if you haven't. See [these issues](https://github.com/LightTable/LightTable/issues?q=is%3Aopen+is%3Aissue+label%3Abeginner) that are ready to be worked on. Feel free to ping a contributor if you need help along the way.
-* `Improving docs`: Check out [these documentation issues](https://github.com/LightTable/docs.lighttable.com/issues). Reading the [official docs](http://docs.lighttable.com/) and checking for errors, typos, etc. would also be great.
+See [CONTRIBUTING.md](https://github.com/LightTable/LightTable/blob/master/CONTRIBUTING.md#contributing).
 
 ## Answering Issues
 
@@ -18,11 +14,7 @@ When answering an issue:
 * If an issue is resolved, encourage the user to close or ping @LightTable/commiters.
 * Be friendly and respectful.
 * For difficult issues, see [[Debugging Issues]]. Feel free to add to it as well.
-
-## Docs
-
-When helping users, please consider updating the [[FAQ]] and [[Developer FAQ]]. The FAQ is for general user questions and rarely exposes LT's guts. The Developer-FAQ is for questions about LT's guts. The user FAQ page will eventually merge into the offical docs as [outlined in this issue](https://github.com/LightTable/docs.lighttable.com/issues/5)
-
+* Consider updating the [[FAQ]] and [[Developer FAQ]]. The FAQ is for general user questions and rarely exposes LT's guts. The Developer-FAQ is for questions about LT's guts. The user FAQ page will eventually merge into the offical docs as [outlined in this issue](https://github.com/LightTable/docs.lighttable.com/issues/5).
 
 ## Issue Labels
 
