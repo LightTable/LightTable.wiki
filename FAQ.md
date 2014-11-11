@@ -135,5 +135,6 @@ Add the following snippet to `Settings: User behaviors`.
 
 ```clojurescript
 {:+ {
+    ;; 2 2 is tab size in spaces and spaces per indent
     :editor [(:lt.objs.editor/tab-settings false 2 2)]}}
 ```
