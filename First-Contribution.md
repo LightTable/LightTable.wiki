@@ -19,7 +19,7 @@ It will be useful to have the console open while developing. Run the command `To
 
 Now you're ready to write a command. Let's add it to the bottom of the file. As you can see from other commands, the `command` function takes a map. That map must contain keys of `:command`, `:desc` and `:exec` that respectively are a unique id, a description you see in the command pane and the function invoked by a command. Let's start with a basic test command:
 
-```clojurescript
+```clojure
 (command {:command :command-stats
           :desc "App: Print command stats"
           :exec (fn []
@@ -36,7 +36,7 @@ You'll notice the command currently prints to the console. While this is good fo
 
 If you spend more time playing with the command map, you'll see that commands can have additional keys e.g. `(->> @cmd/manager :commands vals (map keys))`. One such additional key is `:hidden` which is used to hide commands from the command pane. Try updating the command to include information about a public or hidden commands count. Here's one possible solution for how `:exec` could look to include that information:
 
-```clojurescript
+```clojure
 (fn []
   (notifos/set-msg!
     (str
