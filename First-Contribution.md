@@ -2,7 +2,7 @@ This tutorial assumes you have a basic familiarity with Clojure(Script) and usin
 
 ## Getting Started
 
-The contribution you're going to add is a command for printing command stats. While such a command would normally be added through a plugin, we're adding it to Light Table here as an exercise.
+The contribution you're going to add is a command for printing command stats. While such a command would normally be added through a plugin, we're adding it to Light Table here as an exercise. This tutorial assumes you're contributing to Light Table core. If you were contributing to a Light Table plugin, you would use a forked version of the plugin instead of a forked Light Table but most of the workflow still applies.
 
 First, you'll need to fork Light Table and build a local version of it [using these instructions](https://github.com/LightTable/LightTable/#initial-setup). The install script will take a few minutes. Once it's done, you can start an edge version of LightTable from the commandline e.g. `deploy/light` on OS X.
 
