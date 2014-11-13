@@ -38,6 +38,7 @@ All of us came to LightTable from some other environment. Let's describe its kil
 ### Emacs
   * A [kill ring](http://www.gnu.org/software/emacs/manual/html_node/emacs/Kill-Ring.html)/[mark ring](http://www.gnu.org/software/emacs/manual/html_node/emacs/Mark-Ring.html).
   * [Orgmode](http://orgmode.org/) - see [sacha](https://github.com/cldwalker/sacha)
+  * [occur](https://www.gnu.org/software/emacs/manual/html_node/emacs/Other-Repeating-Search.html)
 
 ### Vim
 ### SublimeText
