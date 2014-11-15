@@ -81,3 +81,17 @@ To do this globally for git, see [this example](https://github.com/cldwalker/dot
 ### How do I add post :init behavior to any object?
 
 When an object is created with `object/create`, object's are initialized with their `:init` and then behaviors that trigger off of `:object.instant` are called. For an example behavior, see the one for [:lt.objs.style/styles](https://github.com/LightTable/LightTable/blob/407e8a9f2395474c2494cb332a37df35d7ed5196/src/lt/objs/style.cljs#L55-L75). This means you can customize any object so tread carefully ;)
+
+### How do I call a shell command?
+
+Since you have node's libraries available, use [child_process.exec](http://nodejs.org/api/child_process.html#child_process_child_process_exec_command_options_callback). Here's an example `ls`:
+
+```clojurescript
+(.exec (js/require "child_process")
+         "ls"
+         (fn [err stdout stderr]
+           (when (seq stdout) (println "STDOUT: " stdout))
+           (when (seq stderr) (println "STDERR: " stderr))))
+```
+
+There's also `lt.objs.proc/exec` which wraps `child_process.exec` and is geared towards objects and behaviors.
