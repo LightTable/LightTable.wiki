@@ -156,6 +156,13 @@ Update ./lighttable/project.clj by adding/changing :dependencies \[\[org.clojure
 
 Right click it and choose `Show docs`.  Alternatively, use `Ctrl-d` which is bound to toggle docs.
 
+### How do I inspect any html element in Light Table?
+Use the `:dev-inspector` command. More info [here](https://groups.google.com/forum/#!searchin/light-table-discussion/debugger/light-table-discussion/UuY5YeCxeEU/BUk3Wer7fLIJ)
+
 ### How do I style any element?
 
-Let's say you want to customize the console fonts. If you look for the console ui, [you'll see](https://github.com/LightTable/LightTable/blob/f2e4d3398f53cb6dc5dc54bb86a0782f3d1beab5/src/lt/objs/console.cljs#L78) its selector is `$('ul.console')`. If you pull up the [dev-inspector command](https://github.com/LightTable/LightTable/wiki/Developer-FAQ#how-do-i-inspect-any-html-element-in-light-table), you can [inspect the element and try some styles on it](https://www.dropbox.com/s/ozy2egb59tin69t/Screenshot%202014-10-29%2008.21.48.png?dl=0). Once you're satisfied with how it looks, transfer those styles to a css file and [load the css file](https://github.com/LightTable/LightTable/wiki/FAQ#how-do-i-load-custom-css-files-at-startup) at startup.
+Let's say you want to customize the console fonts. If you look for the console ui, [you'll see](https://github.com/LightTable/LightTable/blob/f2e4d3398f53cb6dc5dc54bb86a0782f3d1beab5/src/lt/objs/console.cljs#L78) its selector is `$('ul.console')`. If you pull up the [dev-inspector command](#how-do-i-inspect-any-html-element-in-light-table), you can [inspect the element and try some styles on it](https://www.dropbox.com/s/ozy2egb59tin69t/Screenshot%202014-10-29%2008.21.48.png?dl=0). Once you're satisfied with how it looks, transfer those styles to a css file and [load the css file](https://github.com/LightTable/LightTable/wiki/FAQ#how-do-i-load-custom-css-files-at-startup) at startup.
+
+### How do I inspect the html of a page within a browser tab?
+
+Open the inspector, [as explained here](#how-do-i-inspect-any-html-element-in-light-table). Click the console button in the lower left and type `inspect($('#browser iframe').contentDocument)`. This will open up the inspector right to the element containing a page's html.
