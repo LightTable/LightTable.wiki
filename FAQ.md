@@ -1,23 +1,13 @@
-## How can I configure my proxy?
+# Overview
 
-Set the `$http_proxy` and `$https_proxy` environment variables. Support for this was added in [#1451](https://github.com/LightTable/LightTable/pull/1451).
+<ul>
+<li style="font-size: 150%"><a href="#configuration">Configuration</a></li>
+<li style="font-size: 150%"><a href="#miscellaneous">Miscellaneous</a></li>
+</ul>
 
-## How do I set the default Clojure version when running Instarepl outside of the context of a Clojure project?
+## Configuration
 
-Update ./lighttable/project.clj by adding/changing :dependencies \[\[org.clojure/clojure "x.x.x" ]] where x.x.x is of course the Clojure version you want to use by default in your Instarepl sessions whenever LightTable doesn't run in the context of a Clojure project (i.e. double clicking on a shortcut on the desktop to run LightTable).
-
-## How do I connect to an external lein repl?
-
-1. Add `lein-light-nrepl` as a dependency to your project (See [Connect to an nREPL server? section](http://docs.lighttable.com/#how) in the official docs for more).
-2. Start your lein repl:
-
-  ```
-  $ lein repl :headless
-  nREPL server started on port 59305 on host 127.0.0.1
-  ```
-3. Using the command bar, execute the command `Connect: Add Connection`. Select the `Clojure (remote nREPL)` connection and specify the port from your repl session. For the above example this would be `localhost:59305`.
-
-## How do I load custom javascript files on startup?
+### How do I load custom javascript files on startup?
 
 Add a `lt.objs.plugins/load-js` behavior to your `user.behaviors` to load javascript files. For example:
 
@@ -25,7 +15,7 @@ Add a `lt.objs.plugins/load-js` behavior to your `user.behaviors` to load javasc
 :app [(:lt.objs.plugins/load-js ["/Users/me/full/path/to/my.js"])]
 ```
 
-## How do I load custom css files at startup?
+### How do I load custom css files at startup?
 
 Put your css in a file and insert the `:lt.objs.plugins/load-css` into your user.behaviors:
 
@@ -33,7 +23,7 @@ Put your css in a file and insert the `:lt.objs.plugins/load-css` into your user
 :app [(:lt.objs.plugins/load-css "/full/path/to/my.css")]
 ```
 
-## How do I define a custom file type?
+### How do I define a custom file type?
 
 Add a `:lt.objs.files/file-types` behavior to your `user.behaviors`. For example, to define a filetype `.foo`:
 
@@ -41,7 +31,7 @@ Add a `:lt.objs.files/file-types` behavior to your `user.behaviors`. For example
 :files [(:lt.objs.files/file-types [{:name "foo" :exts [:foo] :mime "text/x-foo" :tags [:editor.foo]}] )]
 ```
 
-## How do I prevent LightTable from automatically filling in the pair to `([{"`?
+### How do I prevent LightTable from automatically filling in the pair to `([{"`?
 
 Add the following to your user.keymap:
 
@@ -57,7 +47,7 @@ Add the following to your user.keymap:
                                        :editor.backspace-indent]}}
 ```
 
-## How do I turn off LT's autopolling?
+### How do I turn off LT's autopolling?
 
 Add the following behaviors to respective sections in your `user.behaviors`:
 
@@ -66,11 +56,7 @@ Add the following behaviors to respective sections in your `user.behaviors`:
 :- {:app [:lt.objs.deploy/check-version]}
 ```
 
-## How do I show inline docs for current word?
-
-Right click it and choose `Show docs`.  Alternatively, use `Ctrl-d` which is bound to toggle docs.
-
-## How do I configure Paredit with Vim mode?
+### How do I configure Paredit with Vim mode?
 
 
 Add the following snippet to `Settings: User keymap`.
@@ -84,7 +70,7 @@ Add the following snippet to `Settings: User keymap`.
                               "cmd-shift-." [:paredit.grow.left]}}}
 ```
 
-## How do I hide the intro page?
+### How do I hide the intro page?
 
 
 Add the following to `Settings: User behaviors`.
@@ -95,7 +81,7 @@ Add the following to `Settings: User behaviors`.
      :app [:lt.objs.intro/show-intro]}}
 ```
 
-## How do I get rid of the menubar at the top?
+### How do I get rid of the menubar at the top?
 
 Add the following to `Settings: User behaviors`.
 
@@ -107,7 +93,7 @@ Add the following to `Settings: User behaviors`.
      :window [:lt.objs.menu/set-menu]}}
 ```
 
-## How do I customize my font?
+### How do I customize my font?
 
 Add the following snippet to `Settings: User behaviors`.
 
@@ -116,7 +102,7 @@ Add the following snippet to `Settings: User behaviors`.
     :app [(:lt.objs.style/font-settings "Courier New" "11")]}}
 ```
 
-## How do I change the default font size or zoom level?
+### How do I change the default font size or zoom level?
 
 ```clojurescript
 {:+ {
@@ -124,11 +110,7 @@ Add the following snippet to `Settings: User behaviors`.
     :app [(:lt.objs.app/set-default-zoom-level 2)]}}
 ```
 
-## How do I style any element?
-
-Let's say you want to customize the console fonts. If you look for the console ui, [you'll see](https://github.com/LightTable/LightTable/blob/f2e4d3398f53cb6dc5dc54bb86a0782f3d1beab5/src/lt/objs/console.cljs#L78) its selector is `$('ul.console')`. If you pull up the [dev-inspector command](https://github.com/LightTable/LightTable/wiki/Developer-FAQ#how-do-i-inspect-any-html-element-in-light-table), you can [inspect the element and try some styles on it](https://www.dropbox.com/s/ozy2egb59tin69t/Screenshot%202014-10-29%2008.21.48.png?dl=0). Once you're satisfied with how it looks, transfer those styles to a css file and [load the css file](https://github.com/LightTable/LightTable/wiki/FAQ#how-do-i-load-custom-css-files-at-startup) at startup.
-
-## How do I change my tab or indent settings?
+### How do I change my tab or indent settings?
 
 
 Add the following snippet to `Settings: User behaviors`.
@@ -138,3 +120,42 @@ Add the following snippet to `Settings: User behaviors`.
     ;; 2 2 is tab size in spaces and spaces per indent
     :editor [(:lt.objs.editor/tab-settings false 2 2)]}}
 ```
+
+### How do I call a command every time a file is saved?
+
+For example, to eval the whole file when a clojurescript file is saved, add the following snippet to `Settings: User behaviors`.
+
+```clojurescript
+{:+ {
+     :editor.clojurescript [(:lt.objs.editor.file/on-save :eval-editor]}}
+```
+
+### How can I configure my proxy?
+
+Set the `$http_proxy` and `$https_proxy` environment variables. Support for this was added in [#1451](https://github.com/LightTable/LightTable/pull/1451).
+
+
+## Miscellaneous
+
+### How do I set the default Clojure version when running Instarepl outside of the context of a Clojure project?
+
+Update ./lighttable/project.clj by adding/changing :dependencies \[\[org.clojure/clojure "x.x.x" ]] where x.x.x is of course the Clojure version you want to use by default in your Instarepl sessions whenever LightTable doesn't run in the context of a Clojure project (i.e. double clicking on a shortcut on the desktop to run LightTable).
+
+### How do I connect to an external lein repl?
+
+1. Add `lein-light-nrepl` as a dependency to your project (See [Connect to an nREPL server? section](http://docs.lighttable.com/#how) in the official docs for more).
+2. Start your lein repl:
+
+  ```
+  $ lein repl :headless
+  nREPL server started on port 59305 on host 127.0.0.1
+  ```
+3. Using the command bar, execute the command `Connect: Add Connection`. Select the `Clojure (remote nREPL)` connection and specify the port from your repl session. For the above example this would be `localhost:59305`.
+
+### How do I show inline docs for current word?
+
+Right click it and choose `Show docs`.  Alternatively, use `Ctrl-d` which is bound to toggle docs.
+
+### How do I style any element?
+
+Let's say you want to customize the console fonts. If you look for the console ui, [you'll see](https://github.com/LightTable/LightTable/blob/f2e4d3398f53cb6dc5dc54bb86a0782f3d1beab5/src/lt/objs/console.cljs#L78) its selector is `$('ul.console')`. If you pull up the [dev-inspector command](https://github.com/LightTable/LightTable/wiki/Developer-FAQ#how-do-i-inspect-any-html-element-in-light-table), you can [inspect the element and try some styles on it](https://www.dropbox.com/s/ozy2egb59tin69t/Screenshot%202014-10-29%2008.21.48.png?dl=0). Once you're satisfied with how it looks, transfer those styles to a css file and [load the css file](https://github.com/LightTable/LightTable/wiki/FAQ#how-do-i-load-custom-css-files-at-startup) at startup.
