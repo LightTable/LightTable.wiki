@@ -12,8 +12,10 @@
 Add a `lt.objs.plugins/load-js` behavior to your `user.behaviors` to load javascript files. For example:
 
 ```clojurescript
-:app [(:lt.objs.plugins/load-js ["/Users/me/full/path/to/my.js"])]
+:app [(:lt.objs.plugins/load-js "/Users/me/full/path/to/my.js")]
 ```
+
+Argument for behavior might be a string or a vector of strings.
 
 ### How do I load custom css files at startup?
 
@@ -22,6 +24,8 @@ Put your css in a file and insert the `:lt.objs.plugins/load-css` into your user
 ```clojurescript
 :app [(:lt.objs.plugins/load-css "/full/path/to/my.css")]
 ```
+
+Argument for behavior must be a string.
 
 ### How do I define a custom file type?
 
