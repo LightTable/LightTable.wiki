@@ -50,6 +50,9 @@ All of us came to LightTable from some other environment. Let's describe its kil
   * Find usages (IntelliJ)
   * Jump to source definition (including for libs and core)
   * recently open files panel
+  * Smart renaming of function, variables etc. (replaces all occurences intelligently, not just string-replace)
+  * Support for namespaces (phpStorm; can resolve class-names relative to the current namespace)
+  * Support for phpdoc-annotations (phpStorm; so that the editor knows which kind of object a certain variable is, can show autocompletes, ..)
 
 ## Language plugins
 
