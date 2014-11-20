@@ -1,7 +1,7 @@
 # Overview
 
 <ul>
-<li style="font-size: 150%"><a href="#configuration">Configuration</a></li>
+<li style="font-size: 150%"><a href="#configuration">Configuration:</a> Uses new 0.7.0 flat vector format</li>
 <li style="font-size: 150%"><a href="#miscellaneous">Miscellaneous</a></li>
 </ul>
 
@@ -12,7 +12,7 @@
 Add a `lt.objs.plugins/load-js` behavior to your `user.behaviors` to load javascript files. For example:
 
 ```clojurescript
-:app [(:lt.objs.plugins/load-js "/Users/me/full/path/to/my.js")]
+[:app :lt.objs.plugins/load-js "/Users/me/full/path/to/my.js"]
 ```
 
 Argument for behavior might be a string or a vector of strings.
@@ -22,7 +22,7 @@ Argument for behavior might be a string or a vector of strings.
 Put your css in a file and insert the `:lt.objs.plugins/load-css` into your user.behaviors:
 
 ```clojurescript
-:app [(:lt.objs.plugins/load-css "/full/path/to/my.css")]
+[:app :lt.objs.plugins/load-css "/full/path/to/my.css"]
 ```
 
 Argument for behavior must be a string.
@@ -32,23 +32,7 @@ Argument for behavior must be a string.
 Add a `:lt.objs.files/file-types` behavior to your `user.behaviors`. For example, to define a filetype `.foo`:
 
 ```clojurescript
-:files [(:lt.objs.files/file-types [{:name "foo" :exts [:foo] :mime "text/x-foo" :tags [:editor.foo]}] )]
-```
-
-### How do I prevent LightTable from automatically filling in the pair to `([{"`?
-
-Add the following to your user.keymap:
-
-```clojurescript
- :- {:editor.keys.normal {"\"" [(:editor.repeat-pair "\"")]
-                          "(" [(:editor.open-pair "(")]
-                          ")" [(:editor.close-pair ")")]
-                          "[" [(:editor.open-pair "[")]
-                          "{" [(:editor.open-pair "{")]
-                          "]" [(:editor.close-pair "]")]
-                          "}" [(:editor.close-pair "}")]
-                          "backspace" [:editor.backspace-pair
-                                       :editor.backspace-indent]}}
+[:files :lt.objs.files/file-types [{:name "foo" :exts [:foo] :mime "text/x-foo" :tags [:editor.foo]}] ]
 ```
 
 ### How do I turn off LT's autopolling?
@@ -56,8 +40,8 @@ Add the following to your user.keymap:
 Add the following behaviors to respective sections in your `user.behaviors`:
 
 ```clojurescript
-:+ {:app [:lt.objs.metrics/disable-metrics]}
-:- {:app [:lt.objs.deploy/check-version]}
+[:app :lt.objs.metrics/disable-metrics]
+[:app :-lt.objs.deploy/check-version]
 ```
 
 ### How do I configure Paredit with Vim mode?
@@ -66,12 +50,10 @@ Add the following behaviors to respective sections in your `user.behaviors`:
 Add the following snippet to `Settings: User keymap`.
 
 ```clojure
-{:+ {
-     ...
-     :editor.keys.vim.normal {">" [:paredit.grow.right]
-                              "<" [:paredit.shrink.right]
-                              "cmd-shift-," [:paredit.shrink.left]
-                              "cmd-shift-." [:paredit.grow.left]}}}
+[:editor.keys.vim.normal ">" :paredit.grow.right]
+[:editor.keys.vim.normal "<" :paredit.shrink.right]
+[:editor.keys.vim.normal "cmd-shift-," :paredit.shrink.left]
+[:editor.keys.vim.normal "cmd-shift-." :paredit.grow.left]
 ```
 
 ### How do I hide the intro page?
@@ -80,9 +62,7 @@ Add the following snippet to `Settings: User keymap`.
 Add the following to `Settings: User behaviors`.
 
 ```clojure
-{:- {
-     ...
-     :app [:lt.objs.intro/show-intro]}}
+[:app :-lt.objs.intro/show-intro]
 ```
 
 ### How do I get rid of the menubar at the top?
@@ -90,11 +70,9 @@ Add the following to `Settings: User behaviors`.
 Add the following to `Settings: User behaviors`.
 
 ```clojure
-{:- {
-     ...
-     :app [:lt.objs.menu/create-menu
-           :lt.objs.menu/set-menu]
-     :window [:lt.objs.menu/set-menu]}}
+[:app :-lt.objs.menu/create-menu]
+[:app :-lt.objs.menu/set-menu]
+[:window :-lt.objs.menu/set-menu]}}
 ```
 
 ### How do I customize my font?
@@ -102,16 +80,13 @@ Add the following to `Settings: User behaviors`.
 Add the following snippet to `Settings: User behaviors`.
 
 ```clojurescript
-{:+ {
-    :app [(:lt.objs.style/font-settings "Courier New" "11")]}}
+[:app :lt.objs.style/font-settings "Courier New" "11"]
 ```
 
 ### How do I change the default font size or zoom level?
 
 ```clojurescript
-{:+ {
-    ;; Increases the font size
-    :app [(:lt.objs.app/set-default-zoom-level 2)]}}
+[:app :lt.objs.app/set-default-zoom-level 2]
 ```
 
 ### How do I change my tab or indent settings?
@@ -120,9 +95,16 @@ Add the following snippet to `Settings: User behaviors`.
 Add the following snippet to `Settings: User behaviors`.
 
 ```clojurescript
-{:+ {
-    ;; 2 2 is tab size in spaces and spaces per indent
-    :editor [(:lt.objs.editor/tab-settings false 2 2)]}}
+;; 2 2 is tab size in spaces and spaces per indent
+[:editor :lt.objs.editor/tab-settings false 2 2]
+```
+
+### How do I add pair keybindings?
+
+To have the following characters `{[("` auto pair, add the following snippet to `Settings: User behaviors`.
+
+```clojurescript
+[:app :lt.objs.settings/pair-keymap-diffs]
 ```
 
 ### How do I call a command every time a file is saved?
@@ -130,8 +112,7 @@ Add the following snippet to `Settings: User behaviors`.
 For example, to eval the whole file when a clojurescript file is saved, add the following snippet to `Settings: User behaviors`.
 
 ```clojurescript
-{:+ {
-     :editor.clojurescript [(:lt.objs.editor.file/on-save :eval-editor]}}
+[:editor.clojurescript :lt.objs.editor.file/on-save :eval-editor]
 ```
 
 ### How can I configure my proxy?
