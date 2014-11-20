@@ -16,7 +16,7 @@ For more about ClojureScript, [read its wiki](https://github.com/clojure/clojure
 ## Creating a plugin
 
 * Lein template: https://github.com/mdhaney/lt-plugin-template
-* Quick Start: http://youtu.be/j91Li9kL0t8 See [Notes](#Notes) for updated paths 
+* Quick Start: http://youtu.be/j91Li9kL0t8 See [Notes](#notes) for updated paths 
 * Jakub Arnold [plugin creating tutorial](http://blog.jakubarnold.cz/2014/01/13/light-table-plugin-tutorial.html).
 * Developing a Groovy Light Table client ([1](http://codewader.blogspot.no/2014/02/a-groovy-light-table-client-step-1.html), [2](http://codewader.blogspot.no/2014/02/a-groovy-light-table-client-step-2.html), [3](http://codewader.blogspot.no/2014/05/a-groovy-light-table-client-step-3.html) [4](http://codewader.blogspot.no/2014/05/a-groovy-light-table-client-step-4.html)) by Magnus Rundberget
 
