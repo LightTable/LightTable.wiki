@@ -31,4 +31,4 @@ From version 0.6.0 the `~/.lighttable/plugins` path shown in http://youtu.be/j91
 * linux: ~/.config/LightTable/plugins
 * windows: %APPDATALOCAL%/LightTable/plugins
 
-*Due to Issue #1042 the App: Reload behaviors command will not reload the plugin source. To pick up changes either use interactive eval or restart Light Table.
+Due to Issue #1042 the App: Reload behaviors command will not reload the plugin source. To pick up changes either use interactive eval or restart Light Table.
