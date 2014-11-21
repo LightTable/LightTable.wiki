@@ -167,3 +167,7 @@ Let's say you want to customize the console fonts. If you look for the console u
 ### How do I inspect the html of a page within a browser tab?
 
 [Open the dev-inspector](#how-do-i-inspect-any-html-element-in-light-table). Click the console button in the lower left and type `inspect($('#browser iframe').contentDocument)`. This will open up the inspector right to the element containing a page's html.
+
+### How do I install a custom version of a plugin i.e. an unreleased or old version?
+
+`cd` to your plugins directory. If you don't know your plugins directory, execute the command `App: Light Table version`. From there, rm the current plugin, `git clone https://github.com/USER/PLUGIN` and `git checkout` to a specific version if desired.
