@@ -95,3 +95,8 @@ Since you have node's libraries available, use [child_process.exec](http://nodej
 ```
 
 There's also `lt.objs.proc/exec` which wraps `child_process.exec` and is geared towards objects and behaviors.
+
+### How do I reload a plugin's behaviors?
+
+To try changes you make in a plugin, use interactive eval or save your changes and restart Light Table. The `App: Reload behaviors` command will not reload the plugin source as mentioned in
+[#1042](https://github.com/LightTable/LightTable/issues/1042).
