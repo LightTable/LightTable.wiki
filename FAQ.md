@@ -89,7 +89,7 @@ Add the following to `Settings: User behaviors` to open the console as a tab aut
 [:app :lt.objs.app/run-post-init [:console-tab]]
 ```
 
-Note that some commands can be added to the `run-on-init` behavior but other commands are sensitive to start up behavior ordering and will only work in `run-post-init` (`:console-tab` is an example of such a command).
+Note that some commands can be added to the `run-on-init` behavior but other commands are sensitive to start up order and will only work in the `run-post-init` behavior - `:console-tab` is an example of such a command.
 
 ### How do I customize my font?
 
