@@ -75,6 +75,22 @@ Add the following to `Settings: User behaviors`.
 [:window :-lt.objs.menu/set-menu]}}
 ```
 
+### How do I run a command automatically when LightTable starts up?
+
+Add the following to `Settings: User behaviors` to cause LightTable to go full screen at startup:
+
+```clojure
+[:app :lt.objs.app/run-on-init [:window.fullscreen]]
+```
+
+Add the following to `Settings: User behaviors` to open the console as a tab automatically at startup:
+
+```clojure
+[:app :lt.objs.app/run-post-init [:console-tab]]
+```
+
+Note that some commands can be added to the `run-on-init` behavior but other commands are sensitive to start up behavior ordering and will only work in `run-post-init` (`:console-tab` is an example of such a command).
+
 ### How do I customize my font?
 
 Add the following snippet to `Settings: User behaviors`.
