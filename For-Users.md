@@ -2,6 +2,8 @@
 
 If it's your first time using Light Table, see the [[User Intro]].
 
+If you are coming from Vim, see [[For Vim Users]].
+
 ## Tutorials & Screencasts
 
   * [Getting the feel for the Light Table's instarepl](http://blog.maio.cz/2013/08/getting-feel-for-light-tables-instarepl.html) by Marian Schubert
