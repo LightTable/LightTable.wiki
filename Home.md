@@ -9,7 +9,7 @@
 
 ## Plugins
 
-[official json list](http://plugins.lighttable.com/) and [prettier list of plugins](http://ltplugins.herokuapp.com/). For *not yet implemented* plugins see [wishlist](https://github.com/LightTable/LightTable/wiki/Feature-wishlist)
+All plugins and their metadata are at [plugin-metadata](https://github.com/LightTable/plugin-metadata). For *not yet implemented* plugins see [the wishlist](https://github.com/LightTable/LightTable/wiki/Feature-wishlist)
 
   * [Claire](https://github.com/joshuafcole/claire) Fuzzy File Finder <[discussion](https://groups.google.com/forum/#!topic/light-table-discussion/fP2snRIbT28)> *has JS guts*
   * [Recall](https://github.com/joshuafcole/recall) Workspace persistance *JS guts too*
