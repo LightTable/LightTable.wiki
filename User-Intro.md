@@ -2,7 +2,7 @@
 
 http://www.lighttable.com/
 
-## Install dependencies
+## First Clojure Eval
 
 Start LightTable, and open a new file by pressing `Ctrl-N`
 
@@ -12,7 +12,7 @@ type (+ 1 2) `Ctrl-Enter` (`Cmd-Return` on Mac)
 
 This will tell LightTable to install dependencies. Then eval that expression.
 
-## Start a instarepl
+## Start an instarepl
 
 Press `Ctrl-Space` to show the command bar, then
 type "repl" in the command search box, select one item to run it:
@@ -33,9 +33,9 @@ You can access user settings by opening the Commands menu (Ctrl + Space) and typ
 
 Additionally, you can access the same settings files directly by navigating to them in the following locations:
 
-  * Mac: `~/Library/Application Support/LightTable/settings/`
-  * Linux: `~/.config/LightTable/settings/`
-  * Windows: `%APPDATALOCAL%/LightTable/settings/`
+  * Mac: `~/Library/Application Support/LightTable/User/`
+  * Linux: `~/.config/LightTable/User/`
+  * Windows: `%APPDATALOCAL%/LightTable/User/`
 
 ## What next
 
