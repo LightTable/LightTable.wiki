@@ -179,3 +179,7 @@ Many (though not all) of the OS X hotkeys mentioned in the Light Table documenta
 ### How do I find the keybinding for a command?
 
 When in doubt, you can look up the key sequence by name by pressing ctrl-space (yes, it's really ctrl on this one) and then typing part of the name of the command you want to use. If a key is mapped to the command, it will be printed right below the command name in the command bar.
+
+### How do I open a new file I've created outside Light Table?
+
+If you create a new file outside Light Table, you need to refresh your folder in order to open it with the navigator. To do this, open your workspace pane, right click on the folder that needs refreshing and select `Refresh folder`. Now you can open the new file with the navigator.
