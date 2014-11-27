@@ -171,3 +171,11 @@ Let's say you want to customize the console fonts. If you look for the console u
 ### How do I install a custom version of a plugin i.e. an unreleased or old version?
 
 `cd` to your plugins directory. If you don't know your plugins directory, execute the command `App: Light Table version`. From there, rm the current plugin, `git clone https://github.com/USER/PLUGIN` and `git checkout` to a specific version if desired.
+
+### What are the hotkeys on OSX?
+
+Many (though not all) of the OS X hotkeys mentioned in the Light Table documentation use the cmd key instead of ctrl.
+
+### How do I find the keybinding for a command?
+
+When in doubt, you can look up the key sequence by name by pressing ctrl-space (yes, it's really ctrl on this one) and then typing part of the name of the command you want to use. If a key is mapped to the command, it will be printed right below the command name in the command bar.
