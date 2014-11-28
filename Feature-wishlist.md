@@ -21,7 +21,7 @@ Most desired features may be implemented as [LightTable plugins](https://github.
   * Print a given tab to a printer
   * [Scrollbar search highlighter](https://github.com/LightTable/LightTable/issues/1575)
   * Ability to cut-and-paste an Instarepl session (code + results) to a text file
-  * Beautify code (see issue #617)
+  * Beautify code (see issue [#617](https://github.com/LightTable/LightTable/issues/617))
   * Code bubbles / function view
 
 ## Done
