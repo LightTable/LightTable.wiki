@@ -1,10 +1,6 @@
-## Essential ClojureScript
+## Intro
 
-LightTable is written in [ClojureScript](http://clojure.org/clojurescript).
-
-First check out [David Nolen's tutorial](https://github.com/swannodette/lt-cljs-tutorial).
-
-For more about ClojureScript, [read its wiki](https://github.com/clojure/clojurescript/wiki).
+See the [README section for developers](https://github.com/LightTable/LightTable/#for-developers). For more about ClojureScript, [read its wiki](https://github.com/clojure/clojurescript/wiki).
 
 ## Internals
 
