@@ -183,3 +183,7 @@ When in doubt, you can look up the key sequence by name by pressing ctrl-space (
 ### How do I open a new file I've created outside Light Table?
 
 If you create a new file outside Light Table, you need to refresh your folder in order to open it with the navigator. To do this, open your workspace pane, right click on the folder that needs refreshing and select `Refresh folder`. Now you can open the new file with the navigator.
+
+### How do I auto-repeat keys on OSX?
+
+If you want to press and repeatedly fire a key e.g. `hjkl` in Vim, execute this command in a shell `defaults write com.kodowa.LightTable ApplePressAndHoldEnabled -bool false`. If this doesn't work for your OSX version, you will need to globally enable it `defaults write -g ApplePressAndHoldEnabled -bool false`.
