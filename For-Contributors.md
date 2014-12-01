@@ -11,7 +11,7 @@ When answering an issue:
 
 * Strive to reproduce errors. If something isn't reproducible, let the user know. Reproducing is often half the battle.
 * If an issue is reproducible, ping @LightTable/committers so we can label it and look into it. You're welcome to look into it as well :)
-* If an issue is resolved, encourage the user to close or ping @LightTable/commiters.
+* If an issue is resolved, encourage the user to close or ping @LightTable/committers.
 * Be friendly and respectful.
 * For difficult issues, see [[Debugging Issues]]. Feel free to add to it as well.
 * Consider updating the [[FAQ]] and [[Developer FAQ]]. The FAQ is for general user questions and rarely exposes LT's guts. The Developer-FAQ is for questions about LT's guts. The user FAQ page will eventually merge into the offical docs as [outlined in this issue](https://github.com/LightTable/docs.lighttable.com/issues/5).
