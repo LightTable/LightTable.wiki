@@ -12,7 +12,7 @@ See the [README section for developers](https://github.com/LightTable/LightTable
 ## Creating a plugin
 
 * Lein template: https://github.com/mdhaney/lt-plugin-template
-* Quick Start: http://youtu.be/j91Li9kL0t8 See [Notes](#notes) for updated paths
+* Quick Start: http://youtu.be/j91Li9kL0t8 
   * From version 0.6.0 the `~/.lighttable/plugins` path shown is no longer valid. See [the official docs](http://docs.lighttable.com/#plugins-directory) for the correct path.
 * Jakub Arnold [plugin creating tutorial](http://blog.jakubarnold.cz/2014/01/13/light-table-plugin-tutorial.html).
 * Developing a Groovy Light Table client ([1](http://codewader.blogspot.no/2014/02/a-groovy-light-table-client-step-1.html), [2](http://codewader.blogspot.no/2014/02/a-groovy-light-table-client-step-2.html), [3](http://codewader.blogspot.no/2014/05/a-groovy-light-table-client-step-3.html) [4](http://codewader.blogspot.no/2014/05/a-groovy-light-table-client-step-4.html)) by Magnus Rundberget
