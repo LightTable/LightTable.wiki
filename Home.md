@@ -37,6 +37,7 @@ All plugins and their metadata are at [plugin-metadata](https://github.com/Light
  * [F#](https://github.com/enricosada/LightTable-FSharp)
  * [Groovy](https://github.com/rundis/LightTable-Groovy)
  * [CoffeeScript](https://github.com/davecoates/lt-coffeescript)
+ * [Elixir](https://github.com/rinuboney/lt-elixir)
 
 ## OS Distributions Package
 - Arch Linux AUR: https://aur.archlinux.org/packages/lighttable/
