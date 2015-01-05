@@ -13,3 +13,6 @@ Some emacs-related plugins to consider installing:
 * [Claire](https://github.com/joshuafcole/Claire) - Provides ido-mode-like editing
 * [Bufferize](https://github.com/Frozenlock/Bufferize) - Provides keybindings for similar buffer navigation
 * [Describe Key](https://github.com/Frozenlock/describe-key) - Provides `ctrl-h k` equivalent
+
+## Articles
+* [Light Table and Emacs Keybindings](http://jr0cket.co.uk/2015/01/clojure-with-lighttable-in-emacs-mode.html) - step by step guide on how to install and use the Emacs plugin for Light Table by [@jr0cket](https://twitter.com/jr0cket)
