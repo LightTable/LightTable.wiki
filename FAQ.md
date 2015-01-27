@@ -115,6 +115,19 @@ Add the following snippet to `Settings: User behaviors`.
 [:editor :lt.objs.editor/tab-settings false 2 2]
 ```
 
+### How do I display print margin/column ruller
+
+If you use the [master](https://github.com/LightTable/LightTable/pull/1831) branch add this:
+```clojurescript
+;; Draw a ruler at 80 chars
+[:editor :lt.objs.editor/set-rulers]
+
+;; Or specify multiple rulers
+[:editor :lt.objs.editor/set-rulers [{:lineStyle "dashed" :color "#aff" :column 80}
+                                     {:lineStyle "dashed" :color "#aff" :column 120}]]
+```
+
+
 ### How do I add pair keybindings?
 
 To have the following characters `{[("` auto pair, add the following snippet to `Settings: User behaviors`.
