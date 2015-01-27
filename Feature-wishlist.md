@@ -26,6 +26,7 @@ Most desired features may be implemented as [LightTable plugins](https://github.
   * Recover unsaved Instarepl sessions
   * [Semantic highlighting](https://medium.com/p/3a6db2743a1e/)
   * Extend/shrink selection by semantic units like [expand-region](http://emacsrocks.com/e09.html)
+  * Autoformat/beautify code ([issue](https://github.com/LightTable/LightTable/issues/617), see [ClangFormat](http://clang.llvm.org/docs/ClangFormat.html), [universalindent](http://universalindent.sourceforge.net/features.php), sublime code formatter)
 
 ## Done
 
