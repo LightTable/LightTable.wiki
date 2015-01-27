@@ -24,6 +24,8 @@ Most desired features may be implemented as [LightTable plugins](https://github.
   * Beautify code (see issue [#617](https://github.com/LightTable/LightTable/issues/617))
   * Code bubbles / function view
   * Recover unsaved Instarepl sessions
+  * [Semantic highlighting](https://medium.com/p/3a6db2743a1e/)
+  * Extend/shrink selection by semantic units like [expand-region](http://emacsrocks.com/e09.html)
 
 ## Done
 
