@@ -15,8 +15,7 @@ See the [README section for developers](https://github.com/LightTable/LightTable
 * Quick Start: http://youtu.be/j91Li9kL0t8 
   * From version 0.6.0 the `~/.lighttable/plugins` path shown is no longer valid. See [the official docs](http://docs.lighttable.com/#plugins-directory) for the correct path.
 * Jakub Arnold [plugin creating tutorial](http://blog.jakubarnold.cz/2014/01/13/light-table-plugin-tutorial.html).
-* Developing a Groovy Light Table client ([1](http://codewader.blogspot.no/2014/02/a-groovy-light-table-client-step-1.html), [2](http://codewader.blogspot.no/2014/02/a-groovy-light-table-client-step-2.html), [3](http://codewader.blogspot.no/2014/05/a-groovy-light-table-client-step-3.html) [4](http://codewader.blogspot.no/2014/05/a-groovy-light-table-client-step-4.html)
-[5](http://codewader.blogspot.no/2014/06/a-groovy-light-table-client-step-5.html)) by Magnus Rundberget
+* Developing a Groovy Light Table client ([1](http://rundis.github.io/blog/2014/gr_lt_part1.html), [2](http://rundis.github.io/blog/2014/gr_lt_part2.html), [3](http://rundis.github.io/blog/2014/gr_lt_part3.html), [4](http://rundis.github.io/blog/2014/gr_lt_part4.html) and [5](http://rundis.github.io/blog/2014/gr_lt_part5.html)) by Magnus Rundberget
 
 ## How do I ...
 * [[Developer FAQ]]
