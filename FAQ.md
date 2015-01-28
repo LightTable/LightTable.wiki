@@ -115,7 +115,7 @@ Add the following snippet to `Settings: User behaviors`.
 [:editor :lt.objs.editor/tab-settings false 2 2]
 ```
 
-### How do I display print margin/column ruller
+### How do I display print margin/column ruler?
 
 If you use the [master](https://github.com/LightTable/LightTable/pull/1831) branch add this:
 ```clojurescript
