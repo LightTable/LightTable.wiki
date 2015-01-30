@@ -20,9 +20,10 @@ When answering an issue:
 
 _Please_ keep this list up to date.
 
-* `bug` -Use for misc issues that have no distinguishing labels besides being a bug
+* `bug` - Use for misc issues that have no distinguishing labels besides being a bug
+* `not-reproducible` - Add to any issue that doesn't have reproducible steps to fix the issue
 * `refactor` - Doesn't add or fix any functionality but does improve code quality
-* `keybinding`
+* `keybinding` - Keybinding issues usually related to Mousetrap or international keyboards
 * `nodejs` - Should move to Javascript plugin at some point
 * `blocked` - Blocked by another issue
 * `instarepl` - Should move to Clojure plugin at some point
