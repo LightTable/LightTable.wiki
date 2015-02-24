@@ -47,7 +47,7 @@ All of us came to LightTable from some other environment. Let's describe its kil
 ### Vim
 ### SublimeText
   * minimap sidebar [closed bug report](https://github.com/LightTable/LightTable/issues/781)
-  * ctrl-d to select text matching selection with multiple cursors
+  * ctrl-d to select text matching selection with multiple cursors (only thing I miss)
   * Go to definition anywhere in project with fuzzy complete
 
 ### Jetbrains/Eclipse/Netbeans, etc
