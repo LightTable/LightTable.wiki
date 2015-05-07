@@ -200,3 +200,15 @@ If you create a new file outside Light Table, you need to refresh your folder in
 ### How do I auto-repeat keys on OSX?
 
 If you want to press and repeatedly fire a key e.g. `hjkl` in Vim, execute this command in a shell `defaults write com.kodowa.LightTable ApplePressAndHoldEnabled -bool false`. If this doesn't work for your OSX version, you will need to globally enable it `defaults write -g ApplePressAndHoldEnabled -bool false`.
+
+### What are the names for keys in the keymap files?
+
+Light Table uses [Mousetrap](https://craig.is/killing/mice) for key-bindings. From that page:
+
+> For modifier keys you can use `shift`, `ctrl`, `alt`, or `meta`.
+
+> You can substitute `option` for `alt` and `command` for `meta`.
+
+> Other special keys are `backspace`, `tab`, `enter`, `return`, `capslock`, `esc`, `escape`, `space`, `pageup`, `pagedown`, `end`, `home`, `left`, `up`, `right`, `down`, `ins`, `del`, and `plus`.
+
+> Any other key you should be able to reference by name like `a`, `/`, `$`, `*`, or `=`.
