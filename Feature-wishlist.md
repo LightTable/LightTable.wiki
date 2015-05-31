@@ -69,3 +69,4 @@ All of us came to LightTable from some other environment. Let's describe its kil
   * TypeScript
   * Fortran
   * Meteor
+  * Puppet
