@@ -28,6 +28,7 @@ Most desired features may be implemented as [LightTable plugins](https://github.
   * Extend/shrink selection by semantic units like [expand-region](http://emacsrocks.com/e09.html)
   * Autoformat/beautify code ([issue](https://github.com/LightTable/LightTable/issues/617), see [ClangFormat](http://clang.llvm.org/docs/ClangFormat.html), [universalindent](http://universalindent.sourceforge.net/features.php), sublime code formatter)
   * Keyboard macros as supported by both [vim](http://vim.wikia.com/wiki/Macros) and [emacs](http://www.emacswiki.org/emacs/KeyboardMacros#keyboard_macro).
+  * Visualize recursive processes – see [this issue](https://github.com/LightTable/LightTable/issues/31)
 
 ## Done
 
