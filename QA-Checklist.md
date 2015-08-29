@@ -1,0 +1,58 @@
+## Description
+
+This a checklist of features to QA whenever relevant code effects it and before a release.
+This will be moved into LightTable's docs once core team has fleshed this page out
+
+Core team - feel free to edit
+
+## Checklist
+
+* Inline evaluation
+  * Clojure
+  * ClojureScript (Light Table UI)
+    * `(print :TEST)` prints to our console
+  * JavaScript (NodeJS)
+* Browser
+  * Visit a website, click link and go back
+  * Right click menu
+  * Save on a css, js and html file refreshes connected webpage
+  * Devtools: Verify js console and inspect element
+* Dialogs
+  * Open File
+  * Open Folder
+  * Save File As
+* Plugin Manager
+  * Install plugin - Verify in Installed list and that plugin works
+  * Uninstall plugin
+  * Search plugin
+* Window
+  * Restore position works on re-boot
+  * Zoom in + out
+  * Max, min and full screen
+  * Open second window
+* Tabs
+  * Dragging tabs re-orders them
+  * Create/delete tabset
+  * Drag tab to new tabset
+  * Resize tabset
+* Workspace sidebar
+  * Verify file actions: new, rename, delete and copy
+  * Add and remove project to workspace
+  * Create new workspace
+* Right sidebar
+  * Open file with navigator
+  * Execute command from command bar
+* Search
+  * Search across project and open a result
+  * Search and replace across project
+  * Find in file and navigate between results
+  * Find and replace in file once and using all
+* Open LT
+  * CLI opens LT
+  * CLI opens file with spaces
+  * Open file from window manager
+* Autocomplete
+  * Complete symbol in a code file
+  * Complete behavior in user.behaviors
+  * Complete keymap in user.keymap
+* Clipboard: Copy + paste
