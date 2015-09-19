@@ -9,9 +9,14 @@ Core team - feel free to edit
 
 * Inline evaluation
   * Clojure
+    * Also verify repl processes are killed when LT is closed
   * ClojureScript (Light Table UI)
     * `(print :TEST)` prints to our console
   * JavaScript (NodeJS)
+* Clojure(Script) plugin
+  * Verify `Jump to definition at cursor` command
+  * Verify `Jump back to where you jumped from` command
+  * Verify `Toggle documentation at cursor` command
 * Browser
   * Visit a website, click link and go back
   * Right click menu
@@ -56,3 +61,4 @@ Core team - feel free to edit
   * Complete behavior in user.behaviors
   * Complete keymap in user.keymap
 * Clipboard: Copy + paste
+* Vim and Emacs plugins and their modes work
