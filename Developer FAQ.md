@@ -100,3 +100,14 @@ There's also `lt.objs.proc/exec` which wraps `child_process.exec` and is geared 
 
 To try changes you make in a plugin, use interactive eval or save your changes and restart Light Table. The `App: Reload behaviors` command will not reload the plugin source as mentioned in
 [#1042](https://github.com/LightTable/LightTable/issues/1042).
+
+### How do I add a node package to a plugin?
+
+In your plugin's root, install the dependency e.g. `npm install X --save`. Then to
+require it in your plugin: `(def node-lib (js/require (lt.objs.plugins/local-module "PLUGIN_NAME" "NODE_LIB_NAME"))))`.
+
+See the [JavaScript plugin for an example](https://github.com/LightTable/Javascript/blob/a00e352e6ae5b384333801b47802eea3a4f73d55/src/lt/plugins/js.cljs#L21).
+
+### How do I add a clojurescript library to a plugin?
+
+In your plugin's project.clj, add an entry to `:dependencies`. Note that ClojureScript libraries [are global](https://github.com/LightTable/LightTable/issues/1091). If you're running into issues loading your dependency, check other plugins to see if they're pulling in a conflicting version.

@@ -157,7 +157,7 @@ Update `plugins/clojure/runner/resources/project.clj` by adding/changing `:depen
 
 ### How do I connect to an external lein repl?
 
-1. Add `lein-light-nrepl` as a dependency to your project (See [Connect to an nREPL server? section](http://docs.lighttable.com/#how) in the official docs for more).
+1. Add `lein-light-nrepl` as a dependency to your project (See [Clojure README section](https://github.com/LightTable/Clojure/#connect-to-remote-nrepl) for more).
 2. Start your lein repl:
 
   ```
