@@ -22,6 +22,8 @@ Core team - feel free to edit
   * Right click menu
   * Save on a css, js and html file refreshes connected webpage
   * Devtools: Verify js console and inspect element
+    * Check that LT elements are shown on the *Elements* tab
+    * e.g. run `document.querySelector('.tabsets');` and confirm that a `div` element is selected
 * Dialogs
   * Open File
   * Open Folder
