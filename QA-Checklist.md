@@ -57,7 +57,8 @@ Core team - feel free to edit
 * Open LT
   * CLI opens LT
   * CLI opens file with spaces
-  * Open file from window manager
+  * Open file from window manager when LightTable isn't open.
+  * Open file from window manager when LightTable is already open should open in existing LightTable.
 * Autocomplete
   * Complete symbol in a code file
   * Complete behavior in user.behaviors
