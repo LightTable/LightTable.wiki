@@ -31,6 +31,7 @@ Most desired features may be implemented as [LightTable plugins](https://github.
   * Visualize recursive processes – see [this issue](https://github.com/LightTable/LightTable/issues/31)
   * Ubuntu Unity command integration – see [this issue](https://github.com/LightTable/LightTable/issues/558)
   * Detect file type from shebang line (`#!`) – see [this issue](https://github.com/LightTable/LightTable/issues/1079)
+  * Handle file encodings – see [this issue](https://github.com/LightTable/LightTable/issues/2013)
 
 ## Done
 
