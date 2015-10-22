@@ -32,6 +32,7 @@ Most desired features may be implemented as [LightTable plugins](https://github.
   * Ubuntu Unity command integration – see [this issue](https://github.com/LightTable/LightTable/issues/558)
   * Detect file type from shebang line (`#!`) – see [this issue](https://github.com/LightTable/LightTable/issues/1079)
   * Handle file encodings – see [this issue](https://github.com/LightTable/LightTable/issues/2013)
+  * Built-in workspace keyboard navigation (consider also modeling on Emacs `dired`): https://github.com/bfabry/workspace-nav/issues/7 
 
 ## Done
 
