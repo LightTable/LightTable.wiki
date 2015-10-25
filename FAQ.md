@@ -37,7 +37,7 @@ Add a `:lt.objs.files/file-types` behavior to your `user.behaviors`. For example
 
 ### How do I turn off LT's autopolling?
 
-Add the following behaviors to respective sections in your `user.behaviors`:
+To use LightTable offline, add the following behaviors to respective sections in your `user.behaviors`:
 
 ```clojurescript
 [:app :lt.objs.metrics/disable-metrics]
