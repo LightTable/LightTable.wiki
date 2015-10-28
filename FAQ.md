@@ -212,3 +212,7 @@ Light Table uses [Mousetrap](https://craig.is/killing/mice) for key-bindings. Fr
 > Other special keys are `backspace`, `tab`, `enter`, `return`, `capslock`, `esc`, `escape`, `space`, `pageup`, `pagedown`, `end`, `home`, `left`, `up`, `right`, `down`, `ins`, `del`, and `plus`.
 
 > Any other key you should be able to reference by name like `a`, `/`, `$`, `*`, or `=`.
+
+### Are there limitations to copy and paste?
+
+On OSX yes. If you open any program with tmux or screen, there [will be issues with the Pasteboard](https://github.com/ChrisJohnsen/tmux-MacOSX-pasteboard#mac-os-x-pasteboard-access-under-tmux-and-screen). This link also offers a solution in the form of `brew install reattach-to-user-namespace` and following install instructions
