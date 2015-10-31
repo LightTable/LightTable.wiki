@@ -43,3 +43,4 @@ All plugins and their metadata are at [plugin-metadata](https://github.com/Light
 - Arch Linux AUR: https://aur.archlinux.org/packages/lighttable/
 - Ubuntu PPA: https://launchpad.net/~dr-akulavich/+archive/ubuntu/lighttable
 - OSX homebrew cask: https://github.com/caskroom/homebrew-cask/blob/master/Casks/lighttable.rb
+- Bash script (Linux): https://gist.github.com/aligoren/b8afe78936cacde835be
