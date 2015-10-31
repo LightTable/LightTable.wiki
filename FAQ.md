@@ -1,7 +1,7 @@
 # Overview
 
 <ul>
-<li style="font-size: 150%"><a href="#configuration">Configuration:</a> Uses new 0.7.0 flat vector format</li>
+<li style="font-size: 150%"><a href="#configuration">Configuration:</a> Uses 0.7.0 flat vector format</li>
 <li style="font-size: 150%"><a href="#miscellaneous">Miscellaneous</a></li>
 </ul>
 
@@ -9,7 +9,7 @@
 
 ### How do I load custom javascript files on startup?
 
-Add a `lt.objs.plugins/load-js` behavior to your `user.behaviors` to load javascript files. For example:
+Add a `:lt.objs.plugins/load-js` behavior to your `user.behaviors` to load javascript files. For example:
 
 ```clojurescript
 [:app :lt.objs.plugins/load-js "/Users/me/full/path/to/my.js"]
@@ -117,7 +117,7 @@ Add the following snippet to `Settings: User behaviors`.
 
 ### How do I display print margin/column ruler?
 
-If you use the [master](https://github.com/LightTable/LightTable/pull/1831) branch add this:
+If you use 0.8.0-alpha or greater add this:
 ```clojurescript
 ;; Draw a ruler at 80 chars
 [:editor :lt.objs.editor/set-rulers]
@@ -126,7 +126,6 @@ If you use the [master](https://github.com/LightTable/LightTable/pull/1831) bran
 [:editor :lt.objs.editor/set-rulers [{:lineStyle "dashed" :color "#aff" :column 80}
                                      {:lineStyle "dashed" :color "#aff" :column 120}]]
 ```
-
 
 ### How do I add pair keybindings?
 
@@ -216,3 +215,13 @@ Light Table uses [Mousetrap](https://craig.is/killing/mice) for key-bindings. Fr
 ### Are there limitations to copy and paste?
 
 On OSX yes. If you open any program with tmux or screen, there [will be issues with the Pasteboard](https://github.com/ChrisJohnsen/tmux-MacOSX-pasteboard#mac-os-x-pasteboard-access-under-tmux-and-screen). This link also offers a solution in the form of `brew install reattach-to-user-namespace` and following install instructions
+
+### How do I use CodeMirror addons?
+
+LightTable uses [CodeMirror](http://codemirror.org/) for the underlying text editor. CodeMirror provides an [extensive set of addons](http://codemirror.org/doc/manual.html#addons) that can provide additional features. To use a particular addon, add a `:lt.objs.editor/load-addon` behavior to your `user.behaviors`. For example, to use the matchtags.js addon which highlights a matching tag, add:
+
+```clojurescript
+[:app :lt.objs.editor/load-addon "edit/matchtags.js"]
+```
+
+Note that the addon path is relative to [this directory](https://github.com/LightTable/LightTable/tree/master/deploy/core/node_modules/codemirror/addon) where LightTable stores CodeMirror addons. Also note that LightTable lags some behind CodeMirror so the addons you see on the CodeMirror website may not be available in LightTable yet. It's possible to download an addon and use it with the `:lt.objs.plugins/load-js` behavior but only if the addon can use the CodeMirror version that ships with LightTable.
