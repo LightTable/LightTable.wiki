@@ -34,6 +34,7 @@ Most desired features may be implemented as [LightTable plugins](https://github.
   * Handle file encodings – see [this issue](https://github.com/LightTable/LightTable/issues/2013)
   * Built-in workspace keyboard navigation (consider also modeling on Emacs `dired`): https://github.com/bfabry/workspace-nav/issues/7 
   * jsx support (syntax highlighting and error checking, for example) [per the data-flow js framework hosted at Facebook, React](http://facebook.github.io/react/docs/jsx-in-depth.html)
+  * If there is a highlighted region of text, do operations within only that region (along the lines that Emacs does). This is very useful for search-and-replace within a given code block (conditional) or code scope (function).
 
 ## Done
 
