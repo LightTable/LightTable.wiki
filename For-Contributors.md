@@ -32,13 +32,12 @@ _Please_ keep this list up to date.
 * `enhancement` - Interesting feature suggestion which isn't on the roadmap but welcome
 * `feature` - Feature work that will eventually land in a milestone
 * `task` - A non-coding chore
-* `beginner` - Issues that are well suited for contributors new to cljs and/or LT
+* `beginner` - Issues that are well suited for contributors new to cljs and/or LT. These issues should should suggest possible solutions with code links to make contributing approachable for a beginner
 * `UI` (functionality) - Visual issues - usually css
 * `plugin` (functionality)
 * `experience` - "paper cut" issues which typically aren't serious but can be frustrating
 * `crash` - crash-inducing bugs
 * `python` (language) - Should move to Pythong plugin at some point
-* `nw` (dependency) - node-webkit
 * `cm` (dependency) - code-mirror
 * `fixed-on-master` - For issues that have been fixed and will be closed once a release happens
 * `linux` (platform)
