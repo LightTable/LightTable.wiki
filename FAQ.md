@@ -170,7 +170,7 @@ Update `plugins/clojure/runner/resources/project.clj` by adding/changing `:depen
 Right click it and choose `Show docs`.  Alternatively, use `Ctrl-d` which is bound to toggle docs.
 
 ### How do I inspect any html element in Light Table?
-Use the `:dev-inspector` command. More info [here](https://groups.google.com/forum/#!searchin/light-table-discussion/debugger/light-table-discussion/UuY5YeCxeEU/BUk3Wer7fLIJ)
+Run the `Dev: Open Developer Tools` command, also known as :dev-inspector command. More info [here](https://groups.google.com/forum/#!searchin/light-table-discussion/debugger/light-table-discussion/UuY5YeCxeEU/BUk3Wer7fLIJ)
 
 ### How do I style any element?
 
