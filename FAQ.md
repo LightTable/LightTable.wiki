@@ -35,6 +35,8 @@ Add a `:lt.objs.files/file-types` behavior to your `user.behaviors`. For example
 [:files :lt.objs.files/file-types [{:name "foo" :exts [:foo] :mime "text/x-foo" :tags [:editor.foo]}] ]
 ```
 
+`:exts` also works for filenames. For example, a Ruby plugin could have `:exts [:Rakefile :Gemfile :config.ru :rb]` where the first three are filenames.
+
 ### How do I turn off LT's autopolling?
 
 To use LightTable offline, add the following behaviors to respective sections in your `user.behaviors`:
