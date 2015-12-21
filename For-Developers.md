@@ -19,5 +19,6 @@ See the [README section for developers](https://github.com/LightTable/LightTable
 
 ## How do I ...
 * [[Developer FAQ]]
+* [[Creating an LT Client using LTs' bundled Node]]
 * [communicate with a background process](https://github.com/mads379/lt-ocaml/tree/ehco-server-example)
 * [build eval for a language](https://groups.google.com/d/msg/light-table-discussion/Dg0ldzLx4F4/AYNiYCLwhlwJ)
