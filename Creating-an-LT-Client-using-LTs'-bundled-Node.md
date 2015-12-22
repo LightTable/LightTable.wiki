@@ -1,7 +1,7 @@
 # Background
 Typically when you create a Language plugin for Light Table you will find examples on how to do that for a TCP/IP client.
 This allows you to code the client in whatever language you prefer (perhaps in the language that your plugin is to support). 
-However sometimes it might be more convenient to code the client using Node as the container for the external process. As it happens Light Table ships with Node (through Electron) so why not make use of it ? The [elm-light] plugin (https://github.com/rundis/elm-light) uses this approach to provide language support for [Elm](http://elm-lang.org/)
+However sometimes it might be more convenient to code the client using Node as the container for the external process. As it happens Light Table ships with Node (through Electron) so why not make use of it ? The [elm-light plugin] (https://github.com/rundis/elm-light) uses this approach to provide language support for [Elm](http://elm-lang.org/)
 
 
 # Conventions
@@ -285,4 +285,3 @@ We require a couple of std node modules which we will use soon. Also note the us
 We've covered quite a bit of ground here. The most important bits we tried to communicate is that it isn't all that difficult to create a language client using node. This might hopefully serve as a template for future language plugins
 where using a node client might be a good fit. For the elm plugin it certainly was a good match, for other languages you
 might prefer to code the client in the language you target. Then you should use the tcp/ip approach, which you can find more info about/pointers to in the [[For-Developers]] page on the wiki.
-
