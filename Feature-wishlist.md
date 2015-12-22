@@ -37,6 +37,7 @@ Most desired features may be implemented as [LightTable plugins](https://github.
   * If there is a highlighted region of text, do operations within only that region (along the lines that Emacs does). This is very useful for search-and-replace within a given code block (conditional) or code scope (function).
   * Command for jumping to previous/last-active tab [see #460](https://github.com/LightTable/LightTable/issues/460)
   * Navigate and interact via keyboard for all the things (e.g. connections); see [#1106](https://github.com/LightTable/LightTable/issues/1106)
+  * List commands in command bar by category; see [this issue](https://github.com/LightTable/LightTable/issues/2083)
 
 ## Done
 
