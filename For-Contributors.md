@@ -44,3 +44,4 @@ _Please_ keep this list up to date.
 * `mac` (platform)
 * `windows` (platform)
 * `triaged` - stale issues that were closed due to staleness
+* `shell` - Shell invocation related issues e.g. PATH issues or certain characters in .profile or .bashrc
