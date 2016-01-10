@@ -39,6 +39,7 @@ Most desired features may be implemented as [LightTable plugins](https://github.
   * Navigate and interact via keyboard for all the things (e.g. connections); see [#1106](https://github.com/LightTable/LightTable/issues/1106)
   * List commands in command bar by category; see [this issue](https://github.com/LightTable/LightTable/issues/2083)
   * Font settings per editor (file type) - see [this issue](https://github.com/LightTable/LightTable/issues/1460)
+  * light skin - see [this issue](https://github.com/LightTable/LightTable/issues/1403)
 
 ## Done
 
