@@ -40,6 +40,7 @@ Most desired features may be implemented as [LightTable plugins](https://github.
   * List commands in command bar by category; see [this issue](https://github.com/LightTable/LightTable/issues/2083)
   * Font settings per editor (file type) - see [this issue](https://github.com/LightTable/LightTable/issues/1460)
   * light skin - see [this issue](https://github.com/LightTable/LightTable/issues/1403)
+  * Disable autocompletion for numbers and inside comments - see [this issue](https://github.com/LightTable/LightTable/issues/1064)
 
 ## Done
 
