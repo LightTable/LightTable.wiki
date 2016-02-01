@@ -10,12 +10,14 @@
 
 ### Windows
 
-There are two open issues pertaining to the path of the directory in which LT is installed on Windows computers:
+There are two potential issues pertaining to the path of the directory in which LT is installed on Windows computers:
 
  - [Upgrade fails when installed in Program Files under Windows 7 · Issue #1749](https://github.com/LightTable/LightTable/issues/1749)
  - ["Unable to access jarfile \"...\lein-light-standalone.jar\"" on Windows 7 when running from path with a space in a directory name · Issue #2029](https://github.com/LightTable/LightTable/issues/2029)
 
 Because of those issues you should install LT in a top-level directory or another directory whose path does not contain spaces.
+
+The first issue should also be resolved by granting your Windows user, or an appropriate group of which it's a member, *Modify* permissions (at least) for the sub-directory of *Program Files* in which you copy the LT files.
 
 ## Configuration
 
