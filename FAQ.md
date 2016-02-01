@@ -1,9 +1,21 @@
 # Overview
 
 <ul>
+<li style="font-size: 150%"><a href="#instllation">Installation</a></li>
 <li style="font-size: 150%"><a href="#configuration">Configuration:</a> Uses 0.7.0 flat vector format</li>
 <li style="font-size: 150%"><a href="#miscellaneous">Miscellaneous</a></li>
 </ul>
+
+## Installation
+
+### Windows
+
+There are two open issues pertaining to the path of the directory in which LT is installed on Windows computers:
+
+ - [Upgrade fails when installed in Program Files under Windows 7 · Issue #1749](https://github.com/LightTable/LightTable/issues/1749)
+ - ["Unable to access jarfile \"...\lein-light-standalone.jar\"" on Windows 7 when running from path with a space in a directory name · Issue #2029](https://github.com/LightTable/LightTable/issues/2029)
+
+Because of those issues you should install LT in a top-level directory or another directory whose path does not contain spaces.
 
 ## Configuration
 
