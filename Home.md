@@ -44,6 +44,7 @@ All plugins and their metadata are at [plugin-metadata](https://github.com/Light
 - Ubuntu PPA: https://launchpad.net/~dr-akulavich/+archive/ubuntu/lighttable
 - OSX homebrew cask: https://github.com/caskroom/homebrew-cask/blob/master/Casks/lighttable.rb
 - Bash script (Linux): https://gist.github.com/aligoren/b8afe78936cacde835be
+- Chocolatey package (Windows): https://chocolatey.org/packages/LightTable
 
 ## Miscellaneous Scripts
 - Ubuntu Desktop Icon: https://github.com/LightTable/LightTable/pull/1259
