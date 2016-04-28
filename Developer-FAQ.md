@@ -110,4 +110,11 @@ See the [JavaScript plugin for an example](https://github.com/LightTable/Javascr
 
 ### How do I add a clojurescript library to a plugin?
 
-In your plugin's project.clj, add an entry to `:dependencies`. Note that ClojureScript libraries [are global](https://github.com/LightTable/LightTable/issues/1091). If you're running into issues loading your dependency, check other plugins to see if they're pulling in a conflicting version.
+In your plugin's project.clj, add an entry to `:dependencies`. 
+Note that ClojureScript libraries [are global](https://github.com/LightTable/LightTable/issues/1091). If you're running into issues loading your dependency, check other plugins to see if they're pulling in a conflicting version.
+
+### I've added a clojurescript library to my plugin, but I get a ```TypeError: Cannot read property 'X' of undefined``` error. Now what?
+LightTable loads your plugin js file during bootstrap, so you have two options:
+* Restart LightTable - this should load your cljs dependency when your plugin is loaded
+* Manually eval your dependency in the LightTable UI client. No guarantees that this option will work, though.
+
