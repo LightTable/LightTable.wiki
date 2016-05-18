@@ -45,7 +45,7 @@ All plugins and their metadata are at [plugin-metadata](https://github.com/Light
 - OSX homebrew cask: https://github.com/caskroom/homebrew-cask/blob/master/Casks/lighttable.rb
 - Bash script (Linux): https://gist.github.com/aligoren/b8afe78936cacde835be
 - Chocolatey package (Windows): https://chocolatey.org/packages/LightTable
-- Portable App ([AppImage](http://appimage.org)): https://www.dropbox.com/s/3fbofqvkn8ex55q/LightTable-0.8.1_x64.AppImage.tar.gz?dl=0
+- Portable Linux App ([AppImage](http://appimage.org)): https://www.dropbox.com/s/3fbofqvkn8ex55q/LightTable-0.8.1_x64.AppImage.tar.gz?dl=0
 
 ## Miscellaneous Scripts
 - Ubuntu Desktop Icon: https://github.com/LightTable/LightTable/pull/1259
