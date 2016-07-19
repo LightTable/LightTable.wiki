@@ -59,7 +59,7 @@ All of us came to LightTable from some other environment. Let's describe its kil
   * [occur](https://www.gnu.org/software/emacs/manual/html_node/emacs/Other-Repeating-Search.html)
 
 ### Vim
-  * A plug-in to move around at lightning fast. [EasyMotion]https://github.com/easymotion/vim-easymotion
+  * A plug-in to move around at lightning fast. [EasyMotion](https://github.com/easymotion/vim-easymotion)
 
 ### SublimeText
   * minimap sidebar [closed bug report](https://github.com/LightTable/LightTable/issues/781)
