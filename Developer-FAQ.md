@@ -108,6 +108,10 @@ require it in your plugin: `(def node-lib (js/require (lt.objs.plugins/local-mod
 
 See the [JavaScript plugin for an example](https://github.com/LightTable/Javascript/blob/a00e352e6ae5b384333801b47802eea3a4f73d55/src/lt/plugins/js.cljs#L21).
 
+### Can I use node packages within LightTable itself for my plugin?
+
+It is not advised to use the node modules shipping with LightTable and should not be considered part of the official plugin API. You can of course still pull in the package you need for your plugin independently of LightTable.
+
 ### How do I add a clojurescript library to a plugin?
 
 In your plugin's project.clj, add an entry to `:dependencies`. 
