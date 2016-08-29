@@ -1,0 +1,20 @@
+- [ ] Version update
+   - [ ] Update deploy/core/package.json, deploy/core/version.json and project.clj
+   - [ ] Make sure electron version is up to date in version.json
+   - [ ] Make sure plugin versions in script/build.sh are latest versions
+   - [ ] Make sure version fields in Windows and Mac display the correct version
+- [ ] Add changelog to [CHANGELOG.md](/LightTable/LightTable/blob/master/deploy/core/changelog.md)
+- [ ] Copy changelog to [GH release draft](https://github.com/LightTable/LightTable/releases/new)
+- [ ] Prepare the new milestone
+   - [ ] Create next milestone if it doesn't exist already
+   - [ ] Migrate remaining issues
+   - [ ] Close the milestone that is being published
+- [ ] Upload binaries from `script/build.sh --release` to draft. Don't forget to click *Save draft*!
+   - [ ] Generate an MD5 checksum for the binary package:
+      - [ ] Run `certUtil -hashfile lighttable-x.y.z-windows.zip MD5` on Windows.
+      - [ ] Run `openssl md5 lighttable-x.y.z-mac.tar.gz` on Mac OS X or Linux.
+- [ ] Publish GH release which creates git tag and notifies users about new release
+- [ ] Update download links on lighttable.com
+- [ ] Optional mailing list announcement - [example email](https://gist.github.com/cldwalker/3d67153fe1eade2ae3cf)
+- [ ] Blog post (Major or Minor releases only)
+- [ ] After release, [build api documentation](#build-api-documentation)
