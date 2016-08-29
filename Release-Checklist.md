@@ -17,4 +17,5 @@
 - [ ] Update download links on lighttable.com
 - [ ] Optional mailing list announcement - [example email](https://gist.github.com/cldwalker/3d67153fe1eade2ae3cf)
 - [ ] Blog post (Major or Minor releases only)
+- [ ] Inform @bdukes so that he can update the Chocolatey package
 - [ ] After release, [build api documentation](/LightTable/LightTable/blob/master/doc/for-committers.md#build-api-documentation)
