@@ -14,7 +14,7 @@
       - [ ] Run `certUtil -hashfile lighttable-x.y.z-windows.zip MD5` on Windows.
       - [ ] Run `openssl md5 lighttable-x.y.z-mac.tar.gz` on Mac OS X or Linux.
 - [ ] Publish GH release which creates git tag and notifies users about new release
-- [ ] Update download links on lighttable.com
+- [ ] Update [download links](https://github.com/LightTable/lighttable.com/blob/gh-pages/index.html#L34) on lighttable.com
 - [ ] Optional announcement on the [mailing list](https://groups.google.com/forum/#!forum/light-table) - [example email](https://gist.github.com/cldwalker/3d67153fe1eade2ae3cf)
 - [ ] Blog post (Major or Minor releases only)
 - [ ] Inform @bdukes so that he can update the Chocolatey package
