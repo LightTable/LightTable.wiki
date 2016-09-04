@@ -38,7 +38,7 @@ _Please_ keep this list up to date.
 * `experience` - "paper cut" issues which typically aren't serious but can be frustrating
 * `crash` - crash-inducing bugs
 * `python` (language) - Should move to Pythong plugin at some point
-* `cm` (dependency) - code-mirror
+* `codemirror` (dependency) - code-mirror
 * `fixed-on-master` - For issues that have been fixed and will be closed once a release happens
 * `linux` (platform)
 * `mac` (platform)
