@@ -45,3 +45,9 @@ _Please_ keep this list up to date.
 * `windows` (platform)
 * `triaged` - stale issues that were closed due to staleness
 * `shell` - Shell invocation related issues e.g. PATH issues or certain characters in .profile or .bashrc
+
+## Maintainers of various external Light Table resources:
+
+* Domain name: lighttable.com - Owned by [@ibdknox](https://github.com/ibdknox) and he is responsible for its renewal.
+* Google Analytics for lighttable.com - Point of contact (and who has access) to be determined.
+* Twitter handle: [@lighttable](https://twitter.com/lighttable) - Ownership to be determined.
