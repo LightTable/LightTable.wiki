@@ -18,4 +18,5 @@
 - [ ] Optional announcement on the [mailing list](https://groups.google.com/forum/#!forum/light-table) - [example email](https://gist.github.com/cldwalker/3d67153fe1eade2ae3cf)
 - [ ] Blog post (Major or Minor releases only)
 - [ ] Inform @bdukes so that he can update the Chocolatey package
+- [ ] [Update the Cask file](https://github.com/caskroom/homebrew-cask/blob/master/CONTRIBUTING.md#updating-a-cask)
 - [ ] After release, [build api documentation](/LightTable/LightTable/blob/master/doc/for-committers.md#build-api-documentation)
