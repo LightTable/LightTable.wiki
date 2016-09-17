@@ -37,4 +37,4 @@ Handy list for when you decide you need a break or wish to pursue other paths th
 * Wrap up any outstanding pull requests you opened or hand them off to someone else.
 * Make sure another member has access to any external project resources you controlled.
 * Expect to possibly lose organization access and control - this is a security measure and nothing personal.
-* Don't feel guilt or regret about your decision - relish the experiences gained - you can always come back later!
+* Don't feel guilt or regret about your decision - relish the experiences gained. You can always come back later!
