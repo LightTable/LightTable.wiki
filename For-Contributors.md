@@ -28,3 +28,13 @@ All issues should have at least one relevant label. These aid in finding, sortin
     - See [@ibdknox](https://github.com/ibdknox), [@cldwalker](https://github.com/cldwalker), [@rundis](https://github.com/cldwalker), or [@kenny-evitt](https://github.com/kenny-evitt).
 * Twitter handle [@lighttable](https://twitter.com/lighttable) 
     - See [@ibdknox](https://github.com/ibdknox), [@cldwalker](https://github.com/cldwalker), [@rundis](https://github.com/cldwalker), or [@kenny-evitt](https://github.com/kenny-evitt).
+
+## Departing Maintainer's List
+
+Handy list for when you decide you need a break or wish to pursue other paths that do not involve Light Table:
+
+* Let other organization members know... preferably in advance.
+* Wrap up any outstanding pull requests you opened or hand them off to someone else.
+* Make sure another member has access to any external project resources you controlled.
+* Expect to possibly lose organization access and control - this is a security measure and nothing personal.
+* Don't feel guilt or regret about your decision - relish the experiences gained - you can always come back later!
