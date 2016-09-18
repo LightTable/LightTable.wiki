@@ -27,7 +27,9 @@ All issues should have at least one relevant label. These aid in finding, sortin
 * Google Analytics for lighttable.com 
     - See [@ibdknox](https://github.com/ibdknox), [@cldwalker](https://github.com/cldwalker), [@rundis](https://github.com/cldwalker), or [@kenny-evitt](https://github.com/kenny-evitt).
 * Twitter handle [@lighttable](https://twitter.com/lighttable) 
-    - See [@ibdknox](https://github.com/ibdknox), [@cldwalker](https://github.com/cldwalker), [@rundis](https://github.com/cldwalker), or [@kenny-evitt](https://github.com/kenny-evitt).
+    - See [@ibdknox](https://github.com/ibdknox), [@cldwalker](https://github.com/cldwalker), [@rundis](https://github.com/rundis), or [@kenny-evitt](https://github.com/kenny-evitt).
+* GitBook:
+    - See [@sbauer322](https://github.com/sbauer322) or [@rundis](https://github.com/rundis).
 
 ## Departing Maintainer's List
 
