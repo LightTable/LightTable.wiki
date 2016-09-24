@@ -9,6 +9,9 @@ Run various linters over Light Table and, as needed, make appropriate changes.
 - See https://github.com/LightTable/LightTable/issues/2273
 - Move event related functions `->ev`, `trigger` `on`, `on*`, `off`, `prevent`, `stop-propagation`, `ready` from dom.cljs into events.cljs as they are DOM event related functions.
 - Move style related functions `top`, `bottom`, `left`, `right` from dom.cljs into style.cljs as they are style related. Also consider which of the two namespaces is better for `height`, `width`, `scroll-width`, `offset-top`, `scroll-top`.
+- Investigate if `empty` should use `.-innerText` or `.-textContent` instead of `.-innerHTML`.
+- Investigate if `now` should use `Date.now()` instead of `(.getTime (js/Date.))`.
+- Investigate if `$` and its character reference of `&#36;` should be added to `entities`.
 
 #### ipc.cljs
 
