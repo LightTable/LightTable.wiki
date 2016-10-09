@@ -26,3 +26,7 @@ Run various linters over Light Table and, as needed, make appropriate changes.
 
 - More meaningful parameter names. See https://github.com/LightTable/LightTable/issues/2263
 
+#### docs.cljs
+
+- More meaningful name for namespace... `docs` could mean multiple things, especially since we have an integrated `doc` plugin.
+
