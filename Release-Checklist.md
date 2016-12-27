@@ -1,8 +1,9 @@
 - [ ] Version update
    - [ ] Update deploy/core/package.json, deploy/core/version.json and project.clj
-   - [ ] Make sure electron version is up to date in version.json
+   - [ ] Make sure electron version is up to date in `version.json`
    - [ ] Make sure plugin versions in script/build.sh are latest versions
    - [ ] Make sure version fields in Windows and Mac display the correct version
+   - [ ] Make sure the paths in the [usage section](https://github.com/LightTable/LightTable/blob/master/doc/developer-install.md#usage) of the developer install page are updated
 - [ ] Add changelog to [CHANGELOG.md](/LightTable/LightTable/blob/master/deploy/core/changelog.md)
 - [ ] Copy changelog to [GH release draft](https://github.com/LightTable/LightTable/releases/new)
 - [ ] Prepare the new milestone
