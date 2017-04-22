@@ -15,4 +15,4 @@ If you are coming from Emacs, see [[For Emacs Users]].
   * Leveraging [custom expressions](https://groups.google.com/forum/#!topic/light-table-discussion/lyFzPGI2XMs) to write [Idiomatic Clojure](https://metaphysicaldeveloper.wordpress.com/2013/11/18/idiomatic-clojure-with-lighttable/) code by Daniel Ribeiro
   * [A Guide to Watches](https://medium.com/@zindlerb/guide-to-light-table-watches-fad560f698d3) by Brian Zindler
   * [How to programmatically manage a Light Table-aware nREPL server](http://manuelp.herokuapp.com/posts/14) by Manuel Paccagnella
-  * [Light Table Workflow for Interactive Clojure Development](https://www.safaribooksonline.com/blog/2013/09/11/light-table-workflow-for-interactive-clojure-development/) from Safari Books
+  * [Light Table Workflow for Interactive Clojure Development](https://www.safaribooksonline.com/blog/2013/09/11/light-table-workflow-for-interactive-clojure-development/) from Safari Books. Note at Step 6, you would also need to add quil to `core.clj`'s list of required dependencies.
