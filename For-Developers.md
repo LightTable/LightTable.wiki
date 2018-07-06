@@ -7,7 +7,7 @@ See the [README section for developers](https://github.com/LightTable/LightTable
 * Introduction to BOT: [The IDE as a value](http://www.chris-granger.com/2013/01/24/the-ide-as-data/)
 * Official [README](https://github.com/LightTable/LightTable/blob/master/README.md)
 * Helpful LT [discussion topic](https://groups.google.com/forum/#!topic/light-table-discussion/T3DhzWhabok).
-* [Getting Started Programming Light Table](https://product.reverb.com/getting-started-programming-light-table-f06e10eec522) by Joshua Emmons
+* [Getting Started Programming Light Table](https://product.reverb.com/getting-started-programming-light-table-f06e10eec522) by Yan Pritzker
 
 ## Creating a plugin
 
