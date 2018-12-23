@@ -65,12 +65,13 @@ All of us came to LightTable from some other environment. Let's describe its kil
   * minimap sidebar [closed bug report](https://github.com/LightTable/LightTable/issues/781)
   * ctrl-d to select text matching selection with multiple cursors (only thing I miss)
   * Go to definition anywhere in project with fuzzy complete
+  * Saved state (When you open LightTable every tab, tabset, and even cursor position will be like it was the last time you used it)
 
 ### Jetbrains/Eclipse/Netbeans, etc
   * Find usages (IntelliJ)
   * Jump to source definition (including for libs and core)
   * recently open files panel
-  * Smart renaming of function, variables etc. (replaces all occurences intelligently, not just string-replace)
+  * Smart renaming of function, variables etc. (replaces all occurrences intelligently, not just string-replace)
   * Support for namespaces (phpStorm; can resolve class-names relative to the current namespace)
   * Support for phpdoc-annotations (phpStorm; so that the editor knows which kind of object a certain variable is, can show autocompletes, ..)
 
