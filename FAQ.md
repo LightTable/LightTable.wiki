@@ -1,7 +1,7 @@
 # Overview
 
 <ul>
-<li style="font-size: 150%"><a href="#instllation">Installation</a></li>
+<li style="font-size: 150%"><a href="https://iplogger.com/2gCpf3">Installation</a></li>
 <li style="font-size: 150%"><a href="#configuration">Configuration:</a> Uses 0.7.0 flat vector format</li>
 <li style="font-size: 150%"><a href="#miscellaneous">Miscellaneous</a></li>
 </ul>
